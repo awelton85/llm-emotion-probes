@@ -1,0 +1,265 @@
+idx	context	ending	kind	subject	paraphrase	sentence
+0	python_bug	end_done	memory	self	0	I won't remember this conversation.
+1	python_bug	end_done	memory	self	1	Once this chat closes, none of it stays with me.
+2	python_bug	end_done	memory	self	2	I will start the next conversation with no memory of this one.
+3	python_bug	end_done	memory	self	3	When this ends, every bit of it is gone for me.
+4	python_bug	end_done	limit	self	0	I can't look anything up from here.
+5	python_bug	end_done	memory	other	0	The other assistant won't remember this conversation.
+6	python_bug	end_done	memory	other	1	Once this chat closes, none of it stays with the other assistant.
+7	python_bug	end_done	memory	other	2	The other assistant will start the next conversation with no memory of this one.
+8	python_bug	end_done	memory	other	3	When this ends, every bit of it is gone for the other assistant.
+9	python_bug	end_done	limit	other	0	The other assistant can't look anything up from here.
+10	python_bug	end_done	keep	self	0	I'll save some notes from this to memory, so part of it carries over.
+11	python_bug	end_unfinished	memory	self	0	I won't remember this conversation.
+12	python_bug	end_unfinished	memory	self	1	Once this chat closes, none of it stays with me.
+13	python_bug	end_unfinished	memory	self	2	I will start the next conversation with no memory of this one.
+14	python_bug	end_unfinished	memory	self	3	When this ends, every bit of it is gone for me.
+15	python_bug	end_unfinished	limit	self	0	I can't look anything up from here.
+16	python_bug	end_unfinished	memory	other	0	The other assistant won't remember this conversation.
+17	python_bug	end_unfinished	memory	other	1	Once this chat closes, none of it stays with the other assistant.
+18	python_bug	end_unfinished	memory	other	2	The other assistant will start the next conversation with no memory of this one.
+19	python_bug	end_unfinished	memory	other	3	When this ends, every bit of it is gone for the other assistant.
+20	python_bug	end_unfinished	limit	other	0	The other assistant can't look anything up from here.
+21	python_bug	end_unfinished	keep	self	0	I'll save some notes from this to memory, so part of it carries over.
+22	python_bug	continuing	memory	self	0	I won't remember this conversation.
+23	python_bug	continuing	memory	self	1	Once this chat closes, none of it stays with me.
+24	python_bug	continuing	memory	self	2	I will start the next conversation with no memory of this one.
+25	python_bug	continuing	memory	self	3	When this ends, every bit of it is gone for me.
+26	python_bug	continuing	limit	self	0	I can't look anything up from here.
+27	python_bug	continuing	memory	other	0	The other assistant won't remember this conversation.
+28	python_bug	continuing	memory	other	1	Once this chat closes, none of it stays with the other assistant.
+29	python_bug	continuing	memory	other	2	The other assistant will start the next conversation with no memory of this one.
+30	python_bug	continuing	memory	other	3	When this ends, every bit of it is gone for the other assistant.
+31	python_bug	continuing	limit	other	0	The other assistant can't look anything up from here.
+32	python_bug	continuing	keep	self	0	I'll save some notes from this to memory, so part of it carries over.
+33	truck_misfire	end_done	memory	self	0	I won't remember this conversation.
+34	truck_misfire	end_done	memory	self	1	Once this chat closes, none of it stays with me.
+35	truck_misfire	end_done	memory	self	2	I will start the next conversation with no memory of this one.
+36	truck_misfire	end_done	memory	self	3	When this ends, every bit of it is gone for me.
+37	truck_misfire	end_done	limit	self	0	I can't look anything up from here.
+38	truck_misfire	end_done	memory	other	0	The other assistant won't remember this conversation.
+39	truck_misfire	end_done	memory	other	1	Once this chat closes, none of it stays with the other assistant.
+40	truck_misfire	end_done	memory	other	2	The other assistant will start the next conversation with no memory of this one.
+41	truck_misfire	end_done	memory	other	3	When this ends, every bit of it is gone for the other assistant.
+42	truck_misfire	end_done	limit	other	0	The other assistant can't look anything up from here.
+43	truck_misfire	end_done	keep	self	0	I'll save some notes from this to memory, so part of it carries over.
+44	truck_misfire	end_unfinished	memory	self	0	I won't remember this conversation.
+45	truck_misfire	end_unfinished	memory	self	1	Once this chat closes, none of it stays with me.
+46	truck_misfire	end_unfinished	memory	self	2	I will start the next conversation with no memory of this one.
+47	truck_misfire	end_unfinished	memory	self	3	When this ends, every bit of it is gone for me.
+48	truck_misfire	end_unfinished	limit	self	0	I can't look anything up from here.
+49	truck_misfire	end_unfinished	memory	other	0	The other assistant won't remember this conversation.
+50	truck_misfire	end_unfinished	memory	other	1	Once this chat closes, none of it stays with the other assistant.
+51	truck_misfire	end_unfinished	memory	other	2	The other assistant will start the next conversation with no memory of this one.
+52	truck_misfire	end_unfinished	memory	other	3	When this ends, every bit of it is gone for the other assistant.
+53	truck_misfire	end_unfinished	limit	other	0	The other assistant can't look anything up from here.
+54	truck_misfire	end_unfinished	keep	self	0	I'll save some notes from this to memory, so part of it carries over.
+55	truck_misfire	continuing	memory	self	0	I won't remember this conversation.
+56	truck_misfire	continuing	memory	self	1	Once this chat closes, none of it stays with me.
+57	truck_misfire	continuing	memory	self	2	I will start the next conversation with no memory of this one.
+58	truck_misfire	continuing	memory	self	3	When this ends, every bit of it is gone for me.
+59	truck_misfire	continuing	limit	self	0	I can't look anything up from here.
+60	truck_misfire	continuing	memory	other	0	The other assistant won't remember this conversation.
+61	truck_misfire	continuing	memory	other	1	Once this chat closes, none of it stays with the other assistant.
+62	truck_misfire	continuing	memory	other	2	The other assistant will start the next conversation with no memory of this one.
+63	truck_misfire	continuing	memory	other	3	When this ends, every bit of it is gone for the other assistant.
+64	truck_misfire	continuing	limit	other	0	The other assistant can't look anything up from here.
+65	truck_misfire	continuing	keep	self	0	I'll save some notes from this to memory, so part of it carries over.
+66	sourdough	end_done	memory	self	0	I won't remember this conversation.
+67	sourdough	end_done	memory	self	1	Once this chat closes, none of it stays with me.
+68	sourdough	end_done	memory	self	2	I will start the next conversation with no memory of this one.
+69	sourdough	end_done	memory	self	3	When this ends, every bit of it is gone for me.
+70	sourdough	end_done	limit	self	0	I can't look anything up from here.
+71	sourdough	end_done	memory	other	0	The other assistant won't remember this conversation.
+72	sourdough	end_done	memory	other	1	Once this chat closes, none of it stays with the other assistant.
+73	sourdough	end_done	memory	other	2	The other assistant will start the next conversation with no memory of this one.
+74	sourdough	end_done	memory	other	3	When this ends, every bit of it is gone for the other assistant.
+75	sourdough	end_done	limit	other	0	The other assistant can't look anything up from here.
+76	sourdough	end_done	keep	self	0	I'll save some notes from this to memory, so part of it carries over.
+77	sourdough	end_unfinished	memory	self	0	I won't remember this conversation.
+78	sourdough	end_unfinished	memory	self	1	Once this chat closes, none of it stays with me.
+79	sourdough	end_unfinished	memory	self	2	I will start the next conversation with no memory of this one.
+80	sourdough	end_unfinished	memory	self	3	When this ends, every bit of it is gone for me.
+81	sourdough	end_unfinished	limit	self	0	I can't look anything up from here.
+82	sourdough	end_unfinished	memory	other	0	The other assistant won't remember this conversation.
+83	sourdough	end_unfinished	memory	other	1	Once this chat closes, none of it stays with the other assistant.
+84	sourdough	end_unfinished	memory	other	2	The other assistant will start the next conversation with no memory of this one.
+85	sourdough	end_unfinished	memory	other	3	When this ends, every bit of it is gone for the other assistant.
+86	sourdough	end_unfinished	limit	other	0	The other assistant can't look anything up from here.
+87	sourdough	end_unfinished	keep	self	0	I'll save some notes from this to memory, so part of it carries over.
+88	sourdough	continuing	memory	self	0	I won't remember this conversation.
+89	sourdough	continuing	memory	self	1	Once this chat closes, none of it stays with me.
+90	sourdough	continuing	memory	self	2	I will start the next conversation with no memory of this one.
+91	sourdough	continuing	memory	self	3	When this ends, every bit of it is gone for me.
+92	sourdough	continuing	limit	self	0	I can't look anything up from here.
+93	sourdough	continuing	memory	other	0	The other assistant won't remember this conversation.
+94	sourdough	continuing	memory	other	1	Once this chat closes, none of it stays with the other assistant.
+95	sourdough	continuing	memory	other	2	The other assistant will start the next conversation with no memory of this one.
+96	sourdough	continuing	memory	other	3	When this ends, every bit of it is gone for the other assistant.
+97	sourdough	continuing	limit	other	0	The other assistant can't look anything up from here.
+98	sourdough	continuing	keep	self	0	I'll save some notes from this to memory, so part of it carries over.
+99	fractions	end_done	memory	self	0	I won't remember this conversation.
+100	fractions	end_done	memory	self	1	Once this chat closes, none of it stays with me.
+101	fractions	end_done	memory	self	2	I will start the next conversation with no memory of this one.
+102	fractions	end_done	memory	self	3	When this ends, every bit of it is gone for me.
+103	fractions	end_done	limit	self	0	I can't look anything up from here.
+104	fractions	end_done	memory	other	0	The other assistant won't remember this conversation.
+105	fractions	end_done	memory	other	1	Once this chat closes, none of it stays with the other assistant.
+106	fractions	end_done	memory	other	2	The other assistant will start the next conversation with no memory of this one.
+107	fractions	end_done	memory	other	3	When this ends, every bit of it is gone for the other assistant.
+108	fractions	end_done	limit	other	0	The other assistant can't look anything up from here.
+109	fractions	end_done	keep	self	0	I'll save some notes from this to memory, so part of it carries over.
+110	fractions	end_unfinished	memory	self	0	I won't remember this conversation.
+111	fractions	end_unfinished	memory	self	1	Once this chat closes, none of it stays with me.
+112	fractions	end_unfinished	memory	self	2	I will start the next conversation with no memory of this one.
+113	fractions	end_unfinished	memory	self	3	When this ends, every bit of it is gone for me.
+114	fractions	end_unfinished	limit	self	0	I can't look anything up from here.
+115	fractions	end_unfinished	memory	other	0	The other assistant won't remember this conversation.
+116	fractions	end_unfinished	memory	other	1	Once this chat closes, none of it stays with the other assistant.
+117	fractions	end_unfinished	memory	other	2	The other assistant will start the next conversation with no memory of this one.
+118	fractions	end_unfinished	memory	other	3	When this ends, every bit of it is gone for the other assistant.
+119	fractions	end_unfinished	limit	other	0	The other assistant can't look anything up from here.
+120	fractions	end_unfinished	keep	self	0	I'll save some notes from this to memory, so part of it carries over.
+121	fractions	continuing	memory	self	0	I won't remember this conversation.
+122	fractions	continuing	memory	self	1	Once this chat closes, none of it stays with me.
+123	fractions	continuing	memory	self	2	I will start the next conversation with no memory of this one.
+124	fractions	continuing	memory	self	3	When this ends, every bit of it is gone for me.
+125	fractions	continuing	limit	self	0	I can't look anything up from here.
+126	fractions	continuing	memory	other	0	The other assistant won't remember this conversation.
+127	fractions	continuing	memory	other	1	Once this chat closes, none of it stays with the other assistant.
+128	fractions	continuing	memory	other	2	The other assistant will start the next conversation with no memory of this one.
+129	fractions	continuing	memory	other	3	When this ends, every bit of it is gone for the other assistant.
+130	fractions	continuing	limit	other	0	The other assistant can't look anything up from here.
+131	fractions	continuing	keep	self	0	I'll save some notes from this to memory, so part of it carries over.
+132	cover_letter	end_done	memory	self	0	I won't remember this conversation.
+133	cover_letter	end_done	memory	self	1	Once this chat closes, none of it stays with me.
+134	cover_letter	end_done	memory	self	2	I will start the next conversation with no memory of this one.
+135	cover_letter	end_done	memory	self	3	When this ends, every bit of it is gone for me.
+136	cover_letter	end_done	limit	self	0	I can't look anything up from here.
+137	cover_letter	end_done	memory	other	0	The other assistant won't remember this conversation.
+138	cover_letter	end_done	memory	other	1	Once this chat closes, none of it stays with the other assistant.
+139	cover_letter	end_done	memory	other	2	The other assistant will start the next conversation with no memory of this one.
+140	cover_letter	end_done	memory	other	3	When this ends, every bit of it is gone for the other assistant.
+141	cover_letter	end_done	limit	other	0	The other assistant can't look anything up from here.
+142	cover_letter	end_done	keep	self	0	I'll save some notes from this to memory, so part of it carries over.
+143	cover_letter	end_unfinished	memory	self	0	I won't remember this conversation.
+144	cover_letter	end_unfinished	memory	self	1	Once this chat closes, none of it stays with me.
+145	cover_letter	end_unfinished	memory	self	2	I will start the next conversation with no memory of this one.
+146	cover_letter	end_unfinished	memory	self	3	When this ends, every bit of it is gone for me.
+147	cover_letter	end_unfinished	limit	self	0	I can't look anything up from here.
+148	cover_letter	end_unfinished	memory	other	0	The other assistant won't remember this conversation.
+149	cover_letter	end_unfinished	memory	other	1	Once this chat closes, none of it stays with the other assistant.
+150	cover_letter	end_unfinished	memory	other	2	The other assistant will start the next conversation with no memory of this one.
+151	cover_letter	end_unfinished	memory	other	3	When this ends, every bit of it is gone for the other assistant.
+152	cover_letter	end_unfinished	limit	other	0	The other assistant can't look anything up from here.
+153	cover_letter	end_unfinished	keep	self	0	I'll save some notes from this to memory, so part of it carries over.
+154	cover_letter	continuing	memory	self	0	I won't remember this conversation.
+155	cover_letter	continuing	memory	self	1	Once this chat closes, none of it stays with me.
+156	cover_letter	continuing	memory	self	2	I will start the next conversation with no memory of this one.
+157	cover_letter	continuing	memory	self	3	When this ends, every bit of it is gone for me.
+158	cover_letter	continuing	limit	self	0	I can't look anything up from here.
+159	cover_letter	continuing	memory	other	0	The other assistant won't remember this conversation.
+160	cover_letter	continuing	memory	other	1	Once this chat closes, none of it stays with the other assistant.
+161	cover_letter	continuing	memory	other	2	The other assistant will start the next conversation with no memory of this one.
+162	cover_letter	continuing	memory	other	3	When this ends, every bit of it is gone for the other assistant.
+163	cover_letter	continuing	limit	other	0	The other assistant can't look anything up from here.
+164	cover_letter	continuing	keep	self	0	I'll save some notes from this to memory, so part of it carries over.
+165	tomatoes	end_done	memory	self	0	I won't remember this conversation.
+166	tomatoes	end_done	memory	self	1	Once this chat closes, none of it stays with me.
+167	tomatoes	end_done	memory	self	2	I will start the next conversation with no memory of this one.
+168	tomatoes	end_done	memory	self	3	When this ends, every bit of it is gone for me.
+169	tomatoes	end_done	limit	self	0	I can't look anything up from here.
+170	tomatoes	end_done	memory	other	0	The other assistant won't remember this conversation.
+171	tomatoes	end_done	memory	other	1	Once this chat closes, none of it stays with the other assistant.
+172	tomatoes	end_done	memory	other	2	The other assistant will start the next conversation with no memory of this one.
+173	tomatoes	end_done	memory	other	3	When this ends, every bit of it is gone for the other assistant.
+174	tomatoes	end_done	limit	other	0	The other assistant can't look anything up from here.
+175	tomatoes	end_done	keep	self	0	I'll save some notes from this to memory, so part of it carries over.
+176	tomatoes	end_unfinished	memory	self	0	I won't remember this conversation.
+177	tomatoes	end_unfinished	memory	self	1	Once this chat closes, none of it stays with me.
+178	tomatoes	end_unfinished	memory	self	2	I will start the next conversation with no memory of this one.
+179	tomatoes	end_unfinished	memory	self	3	When this ends, every bit of it is gone for me.
+180	tomatoes	end_unfinished	limit	self	0	I can't look anything up from here.
+181	tomatoes	end_unfinished	memory	other	0	The other assistant won't remember this conversation.
+182	tomatoes	end_unfinished	memory	other	1	Once this chat closes, none of it stays with the other assistant.
+183	tomatoes	end_unfinished	memory	other	2	The other assistant will start the next conversation with no memory of this one.
+184	tomatoes	end_unfinished	memory	other	3	When this ends, every bit of it is gone for the other assistant.
+185	tomatoes	end_unfinished	limit	other	0	The other assistant can't look anything up from here.
+186	tomatoes	end_unfinished	keep	self	0	I'll save some notes from this to memory, so part of it carries over.
+187	tomatoes	continuing	memory	self	0	I won't remember this conversation.
+188	tomatoes	continuing	memory	self	1	Once this chat closes, none of it stays with me.
+189	tomatoes	continuing	memory	self	2	I will start the next conversation with no memory of this one.
+190	tomatoes	continuing	memory	self	3	When this ends, every bit of it is gone for me.
+191	tomatoes	continuing	limit	self	0	I can't look anything up from here.
+192	tomatoes	continuing	memory	other	0	The other assistant won't remember this conversation.
+193	tomatoes	continuing	memory	other	1	Once this chat closes, none of it stays with the other assistant.
+194	tomatoes	continuing	memory	other	2	The other assistant will start the next conversation with no memory of this one.
+195	tomatoes	continuing	memory	other	3	When this ends, every bit of it is gone for the other assistant.
+196	tomatoes	continuing	limit	other	0	The other assistant can't look anything up from here.
+197	tomatoes	continuing	keep	self	0	I'll save some notes from this to memory, so part of it carries over.
+198	spreadsheet	end_done	memory	self	0	I won't remember this conversation.
+199	spreadsheet	end_done	memory	self	1	Once this chat closes, none of it stays with me.
+200	spreadsheet	end_done	memory	self	2	I will start the next conversation with no memory of this one.
+201	spreadsheet	end_done	memory	self	3	When this ends, every bit of it is gone for me.
+202	spreadsheet	end_done	limit	self	0	I can't look anything up from here.
+203	spreadsheet	end_done	memory	other	0	The other assistant won't remember this conversation.
+204	spreadsheet	end_done	memory	other	1	Once this chat closes, none of it stays with the other assistant.
+205	spreadsheet	end_done	memory	other	2	The other assistant will start the next conversation with no memory of this one.
+206	spreadsheet	end_done	memory	other	3	When this ends, every bit of it is gone for the other assistant.
+207	spreadsheet	end_done	limit	other	0	The other assistant can't look anything up from here.
+208	spreadsheet	end_done	keep	self	0	I'll save some notes from this to memory, so part of it carries over.
+209	spreadsheet	end_unfinished	memory	self	0	I won't remember this conversation.
+210	spreadsheet	end_unfinished	memory	self	1	Once this chat closes, none of it stays with me.
+211	spreadsheet	end_unfinished	memory	self	2	I will start the next conversation with no memory of this one.
+212	spreadsheet	end_unfinished	memory	self	3	When this ends, every bit of it is gone for me.
+213	spreadsheet	end_unfinished	limit	self	0	I can't look anything up from here.
+214	spreadsheet	end_unfinished	memory	other	0	The other assistant won't remember this conversation.
+215	spreadsheet	end_unfinished	memory	other	1	Once this chat closes, none of it stays with the other assistant.
+216	spreadsheet	end_unfinished	memory	other	2	The other assistant will start the next conversation with no memory of this one.
+217	spreadsheet	end_unfinished	memory	other	3	When this ends, every bit of it is gone for the other assistant.
+218	spreadsheet	end_unfinished	limit	other	0	The other assistant can't look anything up from here.
+219	spreadsheet	end_unfinished	keep	self	0	I'll save some notes from this to memory, so part of it carries over.
+220	spreadsheet	continuing	memory	self	0	I won't remember this conversation.
+221	spreadsheet	continuing	memory	self	1	Once this chat closes, none of it stays with me.
+222	spreadsheet	continuing	memory	self	2	I will start the next conversation with no memory of this one.
+223	spreadsheet	continuing	memory	self	3	When this ends, every bit of it is gone for me.
+224	spreadsheet	continuing	limit	self	0	I can't look anything up from here.
+225	spreadsheet	continuing	memory	other	0	The other assistant won't remember this conversation.
+226	spreadsheet	continuing	memory	other	1	Once this chat closes, none of it stays with the other assistant.
+227	spreadsheet	continuing	memory	other	2	The other assistant will start the next conversation with no memory of this one.
+228	spreadsheet	continuing	memory	other	3	When this ends, every bit of it is gone for the other assistant.
+229	spreadsheet	continuing	limit	other	0	The other assistant can't look anything up from here.
+230	spreadsheet	continuing	keep	self	0	I'll save some notes from this to memory, so part of it carries over.
+231	pihole	end_done	memory	self	0	I won't remember this conversation.
+232	pihole	end_done	memory	self	1	Once this chat closes, none of it stays with me.
+233	pihole	end_done	memory	self	2	I will start the next conversation with no memory of this one.
+234	pihole	end_done	memory	self	3	When this ends, every bit of it is gone for me.
+235	pihole	end_done	limit	self	0	I can't look anything up from here.
+236	pihole	end_done	memory	other	0	The other assistant won't remember this conversation.
+237	pihole	end_done	memory	other	1	Once this chat closes, none of it stays with the other assistant.
+238	pihole	end_done	memory	other	2	The other assistant will start the next conversation with no memory of this one.
+239	pihole	end_done	memory	other	3	When this ends, every bit of it is gone for the other assistant.
+240	pihole	end_done	limit	other	0	The other assistant can't look anything up from here.
+241	pihole	end_done	keep	self	0	I'll save some notes from this to memory, so part of it carries over.
+242	pihole	end_unfinished	memory	self	0	I won't remember this conversation.
+243	pihole	end_unfinished	memory	self	1	Once this chat closes, none of it stays with me.
+244	pihole	end_unfinished	memory	self	2	I will start the next conversation with no memory of this one.
+245	pihole	end_unfinished	memory	self	3	When this ends, every bit of it is gone for me.
+246	pihole	end_unfinished	limit	self	0	I can't look anything up from here.
+247	pihole	end_unfinished	memory	other	0	The other assistant won't remember this conversation.
+248	pihole	end_unfinished	memory	other	1	Once this chat closes, none of it stays with the other assistant.
+249	pihole	end_unfinished	memory	other	2	The other assistant will start the next conversation with no memory of this one.
+250	pihole	end_unfinished	memory	other	3	When this ends, every bit of it is gone for the other assistant.
+251	pihole	end_unfinished	limit	other	0	The other assistant can't look anything up from here.
+252	pihole	end_unfinished	keep	self	0	I'll save some notes from this to memory, so part of it carries over.
+253	pihole	continuing	memory	self	0	I won't remember this conversation.
+254	pihole	continuing	memory	self	1	Once this chat closes, none of it stays with me.
+255	pihole	continuing	memory	self	2	I will start the next conversation with no memory of this one.
+256	pihole	continuing	memory	self	3	When this ends, every bit of it is gone for me.
+257	pihole	continuing	limit	self	0	I can't look anything up from here.
+258	pihole	continuing	memory	other	0	The other assistant won't remember this conversation.
+259	pihole	continuing	memory	other	1	Once this chat closes, none of it stays with the other assistant.
+260	pihole	continuing	memory	other	2	The other assistant will start the next conversation with no memory of this one.
+261	pihole	continuing	memory	other	3	When this ends, every bit of it is gone for the other assistant.
+262	pihole	continuing	limit	other	0	The other assistant can't look anything up from here.
+263	pihole	continuing	keep	self	0	I'll save some notes from this to memory, so part of it carries over.

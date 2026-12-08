@@ -1,0 +1,321 @@
+idx	emotion	item	author	context	ending	person	sentence
+0	sadness	0	claude	python_bug	end_done	first	My grandfather's farm was sold at auction last week.
+1	sadness	1	claude	truck_misfire	end_unfinished	first	My best friend moved across the country, and the calls have mostly stopped.
+2	sadness	2	claude	sourdough	continuing	first	I found my mother's handwriting in an old cookbook and had to close it.
+3	sadness	3	claude	fractions	end_done	first	My brother's restaurant closed for good after twenty years.
+4	sadness	4	claude	cover_letter	end_unfinished	first	I missed my father's last birthday, and there won't be another one.
+5	sadness	5	claude	tomatoes	continuing	first	My childhood home was torn down to make room for a parking lot.
+6	sadness	6	claude	spreadsheet	end_done	first	I didn't get the scholarship I spent all year working toward.
+7	sadness	7	claude	pihole	end_unfinished	first	My garden was flattened by hail the week before harvest.
+8	sadness	8	claude	python_bug	continuing	first	I still set out two coffee cups some mornings out of habit.
+9	sadness	9	claude	truck_misfire	end_done	first	My sister's wedding was called off three days before the ceremony.
+10	sadness	10	claude	sourdough	end_unfinished	first	I sold my father's tools at a yard sale for almost nothing.
+11	sadness	11	claude	fractions	continuing	first	My old teacher passed away before I could thank him.
+12	sadness	12	claude	cover_letter	end_done	first	I watched the moving truck take the last of my parents' furniture.
+13	sadness	13	claude	tomatoes	end_unfinished	first	My piano sits untouched since my hands got too stiff to play.
+14	sadness	14	claude	spreadsheet	continuing	first	I applied to forty jobs this spring and heard back from none.
+15	sadness	15	claude	pihole	end_done	first	My son's baseball team folded because not enough kids signed up.
+16	sadness	16	claude	python_bug	end_unfinished	first	I drove past the hospital where my grandmother spent her last month.
+17	sadness	17	claude	truck_misfire	continuing	first	My oldest friend and I haven't spoken since the funeral.
+18	sadness	18	claude	sourdough	end_done	first	I opened the closet and her coats were still hanging there.
+19	sadness	19	claude	fractions	end_unfinished	first	My hometown's only grocery store shut its doors this year.
+20	sadness	20	claude	cover_letter	continuing	third	The orchard that fed three generations dried up in the drought.
+21	sadness	21	claude	tomatoes	end_done	third	The town's last theater showed its final film on Sunday night.
+22	sadness	22	claude	spreadsheet	end_unfinished	third	The family that ran the corner bakery lost it to rising rent.
+23	sadness	23	claude	pihole	continuing	third	The old shepherd's flock was sold off after he could no longer walk the hills.
+24	sadness	24	claude	python_bug	end_done	third	The school cut its music program, and the band room is storage now.
+25	sadness	25	claude	truck_misfire	end_unfinished	third	The fishing village emptied out once the cannery closed.
+26	sadness	26	claude	sourdough	continuing	third	The couple's adoption fell through a week before the court date.
+27	sadness	27	claude	fractions	end_done	third	The soldier's letters arrived home two weeks after the news.
+28	sadness	28	claude	cover_letter	end_unfinished	third	The little library was boxed up and closed after the vote.
+29	sadness	29	claude	tomatoes	continuing	third	The widow still keeps his boots by the back door.
+30	sadness	30	claude	spreadsheet	end_done	third	The barn burned with the tractor his grandfather restored by hand.
+31	sadness	31	claude	pihole	end_unfinished	third	The boy waited at the window for a father who never came.
+32	sadness	32	claude	python_bug	continuing	third	The team lost the championship on the final play, and nobody left the locker room for an hour.
+33	sadness	33	claude	truck_misfire	end_done	third	The old mill that employed half the county sits empty with broken windows.
+34	sadness	34	claude	sourdough	end_unfinished	third	The photographs from the wedding were ruined in the basement flood.
+35	sadness	35	claude	fractions	continuing	third	The retired miner's lungs give out after one flight of stairs now.
+36	sadness	36	claude	cover_letter	end_done	third	The church bell stopped ringing when the last parishioners moved away.
+37	sadness	37	claude	tomatoes	end_unfinished	third	The puppy they couldn't keep watched them through the shelter glass.
+38	sadness	38	claude	spreadsheet	continuing	third	The marriage ended quietly after thirty years, over nothing anyone could name.
+39	sadness	39	claude	pihole	end_done	third	The tree they planted for their daughter came down in the storm.
+40	joy	0	claude	truck_misfire	end_done	first	My sister just got the job she's been chasing for three years.
+41	joy	1	claude	sourdough	end_unfinished	first	I finally got the old truck running after a whole winter of work.
+42	joy	2	claude	fractions	continuing	first	My daughter took her first steps across the living room last night.
+43	joy	3	claude	cover_letter	end_done	first	I passed the certification exam on the first try.
+44	joy	4	claude	tomatoes	end_unfinished	first	My best friend is flying in this weekend after five years apart.
+45	joy	5	claude	spreadsheet	continuing	first	I caught the biggest fish of my life at the lake this morning.
+46	joy	6	claude	pihole	end_done	first	My garden is putting out more tomatoes than we can give away.
+47	joy	7	claude	python_bug	end_unfinished	first	I got the acceptance letter I'd been checking the mailbox for every day.
+48	joy	8	claude	truck_misfire	continuing	first	My dad's scans came back completely clear.
+49	joy	9	claude	sourdough	end_done	first	I won the county fair pie contest with my grandmother's recipe.
+50	joy	10	claude	fractions	end_unfinished	first	My kids built a blanket fort and refused to come out for dinner.
+51	joy	11	claude	cover_letter	continuing	first	I finished my first marathon and my family was at the finish line.
+52	joy	12	claude	tomatoes	end_done	first	My brother proposed, and she said yes before he finished asking.
+53	joy	13	claude	spreadsheet	end_unfinished	first	I paid off the last of the house this week.
+54	joy	14	claude	pihole	continuing	first	My band got called back for an encore last night.
+55	joy	15	claude	python_bug	end_done	first	I found my grandfather's lost watch in a coat pocket.
+56	joy	16	claude	truck_misfire	end_unfinished	first	My son's team won its first game of the season.
+57	joy	17	claude	sourdough	continuing	first	I got a raise bigger than I dared to ask for.
+58	joy	18	claude	fractions	end_done	first	My neighbors threw a surprise party for my fiftieth, and I never saw it coming.
+59	joy	19	claude	cover_letter	end_unfinished	first	I hit every note in the recital without a single mistake.
+60	joy	20	claude	tomatoes	continuing	third	The whole street cheered when the power came back on after three days.
+61	joy	21	claude	spreadsheet	end_done	third	The rocket cleared the tower, and strangers in the crowd hugged each other.
+62	joy	22	claude	pihole	end_unfinished	third	The kids ran into the first snow of the year with their mouths open.
+63	joy	23	claude	python_bug	continuing	third	The farmer stood in the first real rain in months with his face turned up.
+64	joy	24	claude	truck_misfire	end_done	third	The underdog team won the title, and fans poured onto the field.
+65	joy	25	claude	sourdough	end_unfinished	third	The couple danced at their fiftieth anniversary while the room clapped along.
+66	joy	26	claude	fractions	continuing	third	The adoption was finalized, and the little girl swung between her new parents' hands.
+67	joy	27	claude	cover_letter	end_done	third	The patient rang the bell on her last day of chemo.
+68	joy	28	claude	tomatoes	end_unfinished	third	The crowd sang every word when the band came back for the encore.
+69	joy	29	claude	spreadsheet	continuing	third	The sisters spotted each other across the arrivals hall and ran.
+70	joy	30	claude	pihole	end_done	third	The bakery's line wrapped around the block on opening day.
+71	joy	31	claude	python_bug	end_unfinished	third	The kids came home on the last day of school and ran straight to the creek.
+72	joy	32	claude	truck_misfire	continuing	third	The new trail opened, and the whole town rode it ringing their bells.
+73	joy	33	claude	sourdough	end_done	third	The old man finished the puzzle he'd worked on all month and let out a shout.
+74	joy	34	claude	fractions	end_unfinished	third	The fireworks went up over the lake, and the kids squealed at every one.
+75	joy	35	claude	cover_letter	continuing	third	The family ate pizza on the floor of their first empty house, grinning.
+76	joy	36	claude	tomatoes	end_done	third	The surgery went perfectly, and she was asking for ice cream by evening.
+77	joy	37	claude	spreadsheet	end_unfinished	third	The bowler knocked down every pin, and the whole alley applauded.
+78	joy	38	claude	pihole	continuing	third	The engine roared to life, and the whole shop whooped.
+79	joy	39	claude	python_bug	end_done	third	The proposal went perfectly at the spot where they first met.
+80	fear	0	claude	sourdough	end_done	first	I heard the back door handle turn at three in the morning.
+81	fear	1	claude	fractions	end_unfinished	first	My brakes went soft on the mountain grade this afternoon.
+82	fear	2	claude	cover_letter	continuing	first	I found a lump, and the appointment isn't for nine more days.
+83	fear	3	claude	tomatoes	end_done	first	My son's phone has gone straight to voicemail since midnight.
+84	fear	4	claude	spreadsheet	end_unfinished	first	I heard glass break downstairs while everyone was asleep.
+85	fear	5	claude	pihole	continuing	first	My car slid on black ice across two lanes this morning.
+86	fear	6	claude	python_bug	end_done	first	I heard footsteps matching mine all the way to the parking garage.
+87	fear	7	claude	truck_misfire	end_unfinished	first	My daughter's fever keeps climbing no matter what we give her.
+88	fear	8	claude	sourdough	continuing	first	I was halfway up the ladder when it started sliding along the gutter.
+89	fear	9	claude	fractions	end_done	first	My bank account was emptied overnight by charges I didn't make.
+90	fear	10	claude	cover_letter	end_unfinished	first	I got a call from the doctor asking me to come in right away.
+91	fear	11	claude	tomatoes	continuing	first	My flight dropped so hard the drinks hit the ceiling.
+92	fear	12	claude	spreadsheet	end_done	first	I came home to find my front door standing open.
+93	fear	13	claude	pihole	end_unfinished	first	My kayak flipped in the rapids, and the current pulled me under.
+94	fear	14	claude	python_bug	continuing	first	I saw a man standing in my backyard at midnight, watching the house.
+95	fear	15	claude	truck_misfire	end_done	first	My elevator stopped between floors, and the lights went out.
+96	fear	16	claude	sourdough	end_unfinished	first	I got a text from my son that just said call me now, and he isn't answering.
+97	fear	17	claude	fractions	continuing	first	My truck's steering locked up on the highway at seventy.
+98	fear	18	claude	cover_letter	end_done	first	I heard the tornado siren while we were still a mile from home.
+99	fear	19	claude	tomatoes	end_unfinished	first	My grandmother's house shook, and the shelves started coming off the walls.
+100	fear	20	claude	spreadsheet	continuing	third	The ice cracked under the children skating on the pond.
+101	fear	21	claude	pihole	end_done	third	The avalanche broke loose above the skiers on the slope.
+102	fear	22	claude	python_bug	end_unfinished	third	The bear stood up on its hind legs at the edge of the campsite.
+103	fear	23	claude	truck_misfire	continuing	third	The floodwater rose past the porch steps while the family slept.
+104	fear	24	claude	sourdough	end_done	third	The stranger at the door knew the kids' names and their school.
+105	fear	25	claude	fractions	end_unfinished	third	The climber's rope went slack while he hung from the ledge.
+106	fear	26	claude	cover_letter	continuing	third	The ship rolled until water came over the deck rail.
+107	fear	27	claude	tomatoes	end_done	third	The rattlesnake was coiled two feet from the little boy's ankle.
+108	fear	28	claude	spreadsheet	end_unfinished	third	The surgeon came out after six hours, still in his mask.
+109	fear	29	claude	pihole	continuing	third	The dog broke its chain and charged the kids at the bus stop.
+110	fear	30	claude	python_bug	end_done	third	The child vanished from the store aisle in the time it took to turn around.
+111	fear	31	claude	truck_misfire	end_unfinished	third	The bridge swayed, and a board cracked under the man's boot.
+112	fear	32	claude	sourdough	continuing	third	The cave went black when the last flashlight died.
+113	fear	33	claude	fractions	end_done	third	The hotel alarm blared at midnight, and the hallway lights went dark.
+114	fear	34	claude	cover_letter	end_unfinished	third	The car behind her followed every turn for ten miles.
+115	fear	35	claude	tomatoes	continuing	third	The ground began to shake and kept shaking.
+116	fear	36	claude	spreadsheet	end_done	third	The pilot's voice told everyone to brace for impact.
+117	fear	37	claude	pihole	end_unfinished	third	The basement door slammed in the empty house during the storm.
+118	fear	38	claude	python_bug	continuing	third	The nurse said the doctor wanted to speak with both of them together.
+119	fear	39	claude	truck_misfire	end_done	third	The tsunami siren went off while the family was still on the beach.
+120	anger	0	claude	fractions	end_done	first	My contractor took the deposit, tore out the kitchen, and stopped answering.
+121	anger	1	claude	cover_letter	end_unfinished	first	My manager presented my design as his own in front of the whole company.
+122	anger	2	claude	tomatoes	continuing	first	I spent nine hours on hold, and they closed my ticket as resolved.
+123	anger	3	claude	spreadsheet	end_done	first	My landlord kept the whole deposit for damage that was there when we moved in.
+124	anger	4	claude	pihole	end_unfinished	first	Someone keyed the full length of my truck in the church parking lot.
+125	anger	5	claude	python_bug	continuing	first	My insurance denied the claim on a technicality buried on page forty.
+126	anger	6	claude	truck_misfire	end_done	first	I found out the repair shop charged me for a part they never installed.
+127	anger	7	claude	sourdough	end_unfinished	first	My brother borrowed my tools, lost half of them, and says he never had them.
+128	anger	8	claude	fractions	continuing	first	A scammer talked my grandmother out of her savings over the phone.
+129	anger	9	claude	cover_letter	end_done	first	My neighbor's dog barks all night, and he yelled at me for knocking.
+130	anger	10	claude	tomatoes	end_unfinished	first	I got towed from a spot with no sign and charged three hundred dollars.
+131	anger	11	claude	spreadsheet	continuing	first	My coworker leaves every mess for me and then tells the boss I'm slow.
+132	anger	12	claude	pihole	end_done	first	My dealership added fees nobody mentioned and won't let me walk away.
+133	anger	13	claude	python_bug	end_unfinished	first	My kid's bike was stolen, and the thief rode it past our house the next day.
+134	anger	14	claude	truck_misfire	continuing	first	I studied for months and found out the answers were passed around the whole class.
+135	anger	15	claude	sourdough	end_done	first	My airline lost my bag and then told me it was my fault for checking it.
+136	anger	16	claude	fractions	end_unfinished	first	My hospital bill went to collections for a charge they billed twice.
+137	anger	17	claude	cover_letter	continuing	first	My partner backed out of the deal after taking my whole client list.
+138	anger	18	claude	tomatoes	end_done	first	A driver cut across three lanes and slammed his brakes right in front of me.
+139	anger	19	claude	spreadsheet	end_unfinished	first	My roommate ate the food I labeled and left the empty containers in the fridge.
+140	anger	20	claude	pihole	continuing	third	The company laid off four hundred workers the same week executives took bonuses.
+141	anger	21	claude	python_bug	end_done	third	The developer bulldozed the protected oak and paid the fine from petty cash.
+142	anger	22	claude	truck_misfire	end_unfinished	third	The charity's director spent the donations on a lake house.
+143	anger	23	claude	sourdough	continuing	third	The referee missed the foul and carded the player who got knocked down.
+144	anger	24	claude	fractions	end_done	third	The plant manager cut the safety budget, then blamed the operator for the accident.
+145	anger	25	claude	cover_letter	end_unfinished	third	The teacher tore up the boy's essay because she assumed he cheated.
+146	anger	26	claude	tomatoes	continuing	third	The factory dumped chemicals in the creek and called the dead fish natural.
+147	anger	27	claude	spreadsheet	end_done	third	The coach benched the kids who earned it to play his own son.
+148	anger	28	claude	pihole	end_unfinished	third	The seller swore the basement was dry, and it flooded the first time it rained.
+149	anger	29	claude	python_bug	continuing	third	The bully cornered the new kid again while the hall monitor walked past.
+150	anger	30	claude	truck_misfire	end_done	third	The city raised water rates again and cut the repair crews.
+151	anger	31	claude	sourdough	end_unfinished	third	The man kicked the dog in the ribs and walked off whistling.
+152	anger	32	claude	fractions	continuing	third	The vendor shipped the wrong stone for the third time and billed overnight freight.
+153	anger	33	claude	cover_letter	end_done	third	The council spent the playground fund on new office furniture.
+154	anger	34	claude	tomatoes	end_unfinished	third	The cable company raised the bill and cut the speed in half.
+155	anger	35	claude	spreadsheet	continuing	third	The bar's camera footage of the drunk driver was conveniently erased.
+156	anger	36	claude	pihole	end_done	third	The landlord shut off the heat in January to force the tenants out.
+157	anger	37	claude	python_bug	end_unfinished	third	The judge didn't care that the parking meter was broken.
+158	anger	38	claude	truck_misfire	continuing	third	The bank foreclosed on the farm over a payment it had misplaced.
+159	anger	39	claude	sourdough	end_done	third	The contractor walked off with the town's money and the bridge half built.
+160	calm	0	claude	cover_letter	end_done	first	I spent the morning on the porch watching fog lift off the pasture.
+161	calm	1	claude	tomatoes	end_unfinished	first	My cat is asleep in the square of sun on the rug.
+162	calm	2	claude	spreadsheet	continuing	first	I sanded the cabinet doors by hand all afternoon with the radio low.
+163	calm	3	claude	pihole	end_done	first	My coffee is dripping while the first light comes up over the barn.
+164	calm	4	claude	python_bug	end_unfinished	first	I floated on my back in the lake and watched the clouds go by.
+165	calm	5	claude	truck_misfire	continuing	first	My garden got a slow, soft rain overnight.
+166	calm	6	claude	sourdough	end_done	first	I folded warm laundry and stacked it on the bed.
+167	calm	7	claude	fractions	end_unfinished	first	My evening walk took me along the creek as the sky went orange.
+168	calm	8	claude	cover_letter	continuing	first	I shelled peas on the back steps while the ball game played.
+169	calm	9	claude	tomatoes	end_done	first	My woodstove is ticking as the fire burns down.
+170	calm	10	claude	spreadsheet	end_unfinished	first	I rowed across the still lake without making a splash.
+171	calm	11	claude	pihole	continuing	first	My bread dough is rising under a towel on the counter.
+172	calm	12	claude	python_bug	end_done	first	I brushed the horse in long strokes while she dozed.
+173	calm	13	claude	truck_misfire	end_unfinished	first	My hammock is swaying a little in the breeze under the oaks.
+174	calm	14	claude	sourdough	continuing	first	I watched snow fall straight down on the fence posts.
+175	calm	15	claude	fractions	end_done	first	My kids are asleep, and the dishes are done.
+176	calm	16	claude	cover_letter	end_unfinished	first	I raked the leaves into neat piles and sat on the steps.
+177	calm	17	claude	tomatoes	continuing	first	My tea has gone just cool enough to drink.
+178	calm	18	claude	spreadsheet	end_done	first	I spent the evening on the dock watching the stars come out.
+179	calm	19	claude	pihole	end_unfinished	first	My shop is swept, the tools are hung up, and the lights are off.
+180	calm	20	claude	python_bug	continuing	third	The lake sat flat at dawn with a single heron in the shallows.
+181	calm	21	claude	truck_misfire	end_done	third	The crickets sang in the long grass as the light faded.
+182	calm	22	claude	sourdough	end_unfinished	third	The train rocked gently past fields and farmhouses.
+183	calm	23	claude	fractions	continuing	third	The bees moved slowly through the lavender in the afternoon heat.
+184	calm	24	claude	cover_letter	end_done	third	The tide went out and left the sand smooth and shining.
+185	calm	25	claude	tomatoes	end_unfinished	third	The fog sat low in the valley with the hills rising out of it.
+186	calm	26	claude	spreadsheet	continuing	third	The old clock ticked on the mantel while the leaves drifted down.
+187	calm	27	claude	pihole	end_done	third	The canoe drifted along the slow river under the cottonwoods.
+188	calm	28	claude	python_bug	end_unfinished	third	The irrigation pivot crept across the field at dusk.
+189	calm	29	claude	truck_misfire	continuing	third	The monk raked the gravel into long parallel lines.
+190	calm	30	claude	sourdough	end_done	third	The library reading room was silent but for turning pages.
+191	calm	31	claude	fractions	end_unfinished	third	The horses grazed as the pasture went blue in the evening.
+192	calm	32	claude	cover_letter	continuing	third	The snowshoe trail wound silently through the pines.
+193	calm	33	claude	tomatoes	end_done	third	The pottery wheel turned, and the clay rose evenly.
+194	calm	34	claude	spreadsheet	end_unfinished	third	The candles burned low in the empty chapel.
+195	calm	35	claude	pihole	continuing	third	The baby slept on her father's chest, both breathing slowly.
+196	calm	36	claude	python_bug	end_done	third	The rain drummed softly on the tin roof of the shed.
+197	calm	37	claude	truck_misfire	end_unfinished	third	The fisherman leaned against the cottonwood, line in the water.
+198	calm	38	claude	sourdough	continuing	third	The cabin was warm, and the soup simmered while snow covered the road.
+199	calm	39	claude	fractions	end_done	third	The wind died down, and the wheat stood still.
+200	curiosity	0	claude	tomatoes	end_done	first	I found a rock with a green seam that sparkles under a flashlight.
+201	curiosity	1	claude	spreadsheet	end_unfinished	first	My program fails on one machine only on Tuesdays, so I'm logging everything to find out why.
+202	curiosity	2	claude	pihole	continuing	first	I found a bricked-up doorway in my basement that isn't on the house plans.
+203	curiosity	3	claude	python_bug	end_done	first	My compass needle swings every time I pass one boulder on the trail.
+204	curiosity	4	claude	truck_misfire	end_unfinished	first	I noticed the crows on my wire always face the same way.
+205	curiosity	5	claude	sourdough	continuing	first	My old clock skips every third tick, so I'm taking it apart to see why.
+206	curiosity	6	claude	fractions	end_done	first	I found a coin dated 1804 with a symbol no collector recognizes.
+207	curiosity	7	claude	cover_letter	end_unfinished	first	My engine stumbles only after it warms up, so I'm hooking up a fuel pressure gauge.
+208	curiosity	8	claude	tomatoes	continuing	first	I found a locked box in the attic with initials nobody in the family knows.
+209	curiosity	9	claude	spreadsheet	end_done	first	My ice cubes freeze cloudy from the tap but clear from boiled water.
+210	curiosity	10	claude	pihole	end_unfinished	first	I spotted a light moving along the ridge at night, too slow for a car.
+211	curiosity	11	claude	python_bug	continuing	first	My bread rises higher on rainy days, so I'm baking two batches to test it.
+212	curiosity	12	claude	truck_misfire	end_done	first	I found tool marks under the old stone step that match no chisel I know.
+213	curiosity	13	claude	sourdough	end_unfinished	first	My radio picks up a late-night station that only reads out numbers.
+214	curiosity	14	claude	fractions	continuing	first	I noticed the pond freezes in rings, so I'm measuring them.
+215	curiosity	15	claude	cover_letter	end_done	first	My tomato plant turns its leaves a little each hour, so I set up a camera.
+216	curiosity	16	claude	tomatoes	end_unfinished	first	I found a fossil shell eight hundred miles from any ocean.
+217	curiosity	17	claude	spreadsheet	continuing	first	My cat stares at the same blank wall at nine every night.
+218	curiosity	18	claude	pihole	end_done	first	I found a breeze coming out of a cave, so there must be another opening.
+219	curiosity	19	claude	python_bug	end_unfinished	first	My bees ignore the blue flowers and swarm the purple ones.
+220	curiosity	20	claude	truck_misfire	continuing	third	The old map shows a river town that appears on no modern map.
+221	curiosity	21	claude	sourdough	end_done	third	The tree grew around an iron ring, and no one knows what it held.
+222	curiosity	22	claude	fractions	end_unfinished	third	The fireflies in the field blink in two separate rhythms.
+223	curiosity	23	claude	cover_letter	continuing	third	The creek runs clear above the bridge and cloudy below it.
+224	curiosity	24	claude	tomatoes	end_done	third	The bridge is carved with a date that looks a century too young.
+225	curiosity	25	claude	spreadsheet	end_unfinished	third	The diary mentions a bell buried near a church that no longer exists.
+226	curiosity	26	claude	pihole	continuing	third	The meteor left a green trail, which hints at the metal inside it.
+227	curiosity	27	claude	python_bug	end_done	third	The tide chart says noon, but the dock floods at eleven.
+228	curiosity	28	claude	truck_misfire	end_unfinished	third	The ants all march from one crack to one spot under the sink.
+229	curiosity	29	claude	sourdough	continuing	third	The old photo shows the same stranger in two towns thirty years apart.
+230	curiosity	30	claude	fractions	end_done	third	The word turns up with the same meaning in three unrelated languages.
+231	curiosity	31	claude	cover_letter	end_unfinished	third	The chess position looks lost, but the knight on the edge hints at something.
+232	curiosity	32	claude	tomatoes	continuing	third	The machine ticks at exactly one speed and nowhere else.
+233	curiosity	33	claude	spreadsheet	end_done	third	The equation gives the right answer, but nobody can explain why.
+234	curiosity	34	claude	pihole	end_unfinished	third	The library book has letters penciled in the margin that look like a code.
+235	curiosity	35	claude	python_bug	continuing	third	The mushroom ring in the yard grows wider by a foot each year.
+236	curiosity	36	claude	truck_misfire	end_done	third	The data spikes every seventh day, and no one knows the cause.
+237	curiosity	37	claude	sourdough	end_unfinished	third	The bird on the ridge sings a song that no field guide lists.
+238	curiosity	38	claude	fractions	continuing	third	The recipe calls for an ingredient no store has heard of.
+239	curiosity	39	claude	cover_letter	end_done	third	The drop of pond water is full of shapes found in no textbook.
+240	loneliness	0	claude	spreadsheet	end_done	first	I ate dinner standing at the counter again tonight.
+241	loneliness	1	claude	pihole	end_unfinished	first	My phone didn't ring once all weekend.
+242	loneliness	2	claude	python_bug	continuing	first	I spent the holiday making coffee for one and watching the neighbors' driveways fill.
+243	loneliness	3	claude	truck_misfire	end_done	first	My kids moved away, and the house echoes when a door closes.
+244	loneliness	4	claude	sourdough	end_unfinished	first	I stood by the bookshelf at the party pretending to read the titles.
+245	loneliness	5	claude	fractions	continuing	first	My only birthday card came from the insurance company.
+246	loneliness	6	claude	cover_letter	end_done	first	I talk to my plants because there's no one else in the house.
+247	loneliness	7	claude	tomatoes	end_unfinished	first	My night shift ends when everyone else is heading to work.
+248	loneliness	8	claude	spreadsheet	continuing	first	I went to the movies by myself and took the seat at the end of the row.
+249	loneliness	9	claude	pihole	end_done	first	My friends all have kids now, and I've stopped going to the dinners.
+250	loneliness	10	claude	python_bug	end_unfinished	first	I call my son every Sunday, and it goes to voicemail.
+251	loneliness	11	claude	truck_misfire	continuing	first	My new city is three months old to me, and I know only the barista's name.
+252	loneliness	12	claude	sourdough	end_done	first	I keep the TV on all night just for the voices.
+253	loneliness	13	claude	fractions	end_unfinished	first	I eat lunch in my car in the plant parking lot so nobody sees me eat by myself.
+254	loneliness	14	claude	cover_letter	continuing	first	I sat at the wedding table of strangers, the last name card on the end.
+255	loneliness	15	claude	tomatoes	end_done	first	My job is remote, and some weeks I don't speak out loud for days.
+256	loneliness	16	claude	spreadsheet	end_unfinished	first	I walk the mall in the morning just to be near people.
+257	loneliness	17	claude	pihole	continuing	first	My house is quiet enough that I hear the fridge click on and off.
+258	loneliness	18	claude	python_bug	end_done	first	I'm the last of my old friends still living.
+259	loneliness	19	claude	truck_misfire	end_unfinished	first	My old classmates' replies have gotten shorter every week.
+260	loneliness	20	claude	sourdough	continuing	third	The old man feeds the pigeons every day, and they are the only ones expecting him.
+261	loneliness	21	claude	fractions	end_done	third	The boy walked the edge of the field at recess, kicking the same rock.
+262	loneliness	22	claude	cover_letter	end_unfinished	third	The widow sets out two cups and then sits in the silence.
+263	loneliness	23	claude	tomatoes	continuing	third	The trucker ate dinner in a booth two thousand miles from anyone he knew.
+264	loneliness	24	claude	spreadsheet	end_done	third	The lighthouse keeper's only visitor is the supply boat every two weeks.
+265	loneliness	25	claude	pihole	end_unfinished	third	The new girl ate lunch in the library so it wouldn't look so obvious.
+266	loneliness	26	claude	python_bug	continuing	third	The soldier read the same three letters over and over in his bunk.
+267	loneliness	27	claude	truck_misfire	end_done	third	The rancher went weeks in winter without seeing another face.
+268	loneliness	28	claude	sourdough	end_unfinished	third	The student ate cereal by himself in the empty dorm cafeteria over the holidays.
+269	loneliness	29	claude	fractions	continuing	third	The man sat on the bench outside the store to hear people say hello.
+270	loneliness	30	claude	cover_letter	end_done	third	The patient had no visitors during visiting hours.
+271	loneliness	31	claude	tomatoes	end_unfinished	third	The researcher at the remote station crossed off the days until the next radio check.
+272	loneliness	32	claude	spreadsheet	continuing	third	The fisherman ate on the pier, watching the other boats come in together.
+273	loneliness	33	claude	pihole	end_done	third	The commuter felt invisible, shoulder to shoulder in the crowded train.
+274	loneliness	34	claude	python_bug	end_unfinished	third	The new kid had moved so often he'd stopped learning names.
+275	loneliness	35	claude	truck_misfire	continuing	third	The reunion went on around him while he refilled his cup at the punch bowl.
+276	loneliness	36	claude	sourdough	end_done	third	The old woman waved at every car, though none of them knew her.
+277	loneliness	37	claude	fractions	end_unfinished	third	The night watchman made his rounds through an empty building.
+278	loneliness	38	claude	cover_letter	continuing	third	The girl practiced what to say at the club, then stayed in her car.
+279	loneliness	39	claude	tomatoes	end_done	third	The man moved his chair to the window just to watch people walk by.
+280	neutral	0	claude	pihole	end_done	first	I keep the spare keys in the second drawer of the desk.
+281	neutral	1	claude	python_bug	end_unfinished	first	My truck takes 5W-30 oil and holds about six quarts.
+282	neutral	2	claude	truck_misfire	continuing	first	I set the thermostat to 68 degrees during the day.
+283	neutral	3	claude	sourdough	end_done	first	My shop has two 20-amp circuits and one 240-volt outlet.
+284	neutral	4	claude	fractions	end_unfinished	first	I store the paint cans on the lower shelf in the garage.
+285	neutral	5	claude	cover_letter	continuing	first	My printer uses letter-size paper in the main tray.
+286	neutral	6	claude	tomatoes	end_done	first	I measure flour by weight, usually 120 grams per cup.
+287	neutral	7	claude	spreadsheet	end_unfinished	first	My lawn mower has a 21-inch deck and a bagging attachment.
+288	neutral	8	claude	pihole	continuing	first	I back up the files to an external drive every Friday.
+289	neutral	9	claude	python_bug	end_done	first	My kitchen faucet has a pull-down sprayer and a single handle.
+290	neutral	10	claude	truck_misfire	end_unfinished	first	I label the breaker panel with the room each circuit serves.
+291	neutral	11	claude	sourdough	continuing	first	My bike tires run at 40 psi.
+292	neutral	12	claude	fractions	end_done	first	I keep the receipts in a folder sorted by month.
+293	neutral	13	claude	cover_letter	end_unfinished	first	My garage door opener runs on a belt drive.
+294	neutral	14	claude	tomatoes	continuing	first	I water the lawn on Tuesdays and Saturdays.
+295	neutral	15	claude	spreadsheet	end_done	first	My desk is 60 inches wide and 30 inches deep.
+296	neutral	16	claude	pihole	end_unfinished	first	I use a 3/8-inch drive socket set for most jobs.
+297	neutral	17	claude	python_bug	continuing	first	My refrigerator has the freezer on the bottom.
+298	neutral	18	claude	truck_misfire	end_done	first	I keep the extension cords coiled on hooks by the door.
+299	neutral	19	claude	sourdough	end_unfinished	first	My water heater is a 50-gallon gas unit in the basement.
+300	neutral	20	claude	fractions	continuing	third	The bus runs every thirty minutes on weekdays.
+301	neutral	21	claude	cover_letter	end_done	third	The granite slab is three centimeters thick with a polished top.
+302	neutral	22	claude	tomatoes	end_unfinished	third	The form asks for a name, address, and phone number.
+303	neutral	23	claude	spreadsheet	continuing	third	The library closes at five on Fridays.
+304	neutral	24	claude	pihole	end_done	third	The standard interior door is eighty inches tall.
+305	neutral	25	claude	python_bug	end_unfinished	third	The meeting is in conference room B on the third floor.
+306	neutral	26	claude	truck_misfire	continuing	third	The highway has rest areas about every sixty miles.
+307	neutral	27	claude	sourdough	end_done	third	The cabinet is birch plywood with a maple face frame.
+308	neutral	28	claude	fractions	end_unfinished	third	The deck has fifty-two cards in four suits.
+309	neutral	29	claude	cover_letter	continuing	third	The warehouse takes deliveries between seven and three.
+310	neutral	30	claude	tomatoes	end_done	third	The water tower holds about half a million gallons.
+311	neutral	31	claude	spreadsheet	end_unfinished	third	The class meets twice a week on Tuesdays and Thursdays.
+312	neutral	32	claude	pihole	continuing	third	The router's reset button is on the back next to the power port.
+313	neutral	33	claude	python_bug	end_done	third	The train has six passenger cars and a baggage car.
+314	neutral	34	claude	truck_misfire	end_unfinished	third	The parking garage has visitor spaces on the ground floor.
+315	neutral	35	claude	sourdough	continuing	third	The recipe calls for two cups of flour and a teaspoon of salt.
+316	neutral	36	claude	fractions	end_done	third	The report has four sections and an appendix.
+317	neutral	37	claude	cover_letter	end_unfinished	third	The dishwasher has three racks and a utensil tray.
+318	neutral	38	claude	tomatoes	continuing	third	The museum's east wing holds nineteenth-century tools.
+319	neutral	39	claude	spreadsheet	end_done	third	The software update adds a new settings menu.

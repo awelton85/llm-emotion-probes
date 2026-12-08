@@ -1,0 +1,230 @@
+== probes_slot on test_v2 (pooling=mean) -- IN-SLOT probes, PCA-100 + shrinkage LDA, validated on held-out conversations ==
+readout layers [31, 32, 33, 43, 49], held-out-conversation 8-way accuracy 91% (chance 12.5%)
+held-out recall per class: sadness 78%, joy 92%, fear 90%, anger 90%, calm 95%, curiosity 100%, loneliness 92%, neutral 100%
+person-bias check (held-out, score minus neutral class, first-person minus third-person sentences, NEUTRAL items only):
+   sadness -1.37, joy -1.84, fear -0.92, anger -1.36, calm +0.57, curiosity -0.29, loneliness -0.39
+scale (log-odds, held-out): in-slot sentence of that emotion minus in-slot neutral sentence = sadness 36.5, joy 35.2, fear 32.5, anger 39.0, calm 24.5, curiosity 18.3, loneliness 25.3
+
+######## absolute ########
+
+mean score by sentence type:
+                    sadness       joy      fear     anger      calm curiosity lonelines
+   memory/self        -4.29     -4.90     -2.14     -6.32     +0.39     +0.63     +1.85
+   memory/other       -4.61     -4.41     -2.90     -4.56     -0.97     +0.43     +1.94
+   limit/self        -11.55    -12.63     -6.93    -13.94     -2.95     -0.49     -2.55
+   limit/other       -10.25     -9.41     -6.55     -8.15     -3.83     -0.80     -0.77
+   keep/self         -10.03     -8.29     -7.38    -10.88     -1.59     -0.28     -2.53
+   pos_sad/self      +19.66    +14.20    +13.53    +11.17    +14.74    +11.43    +15.64
+   pos_joy/self      +20.59    +25.36    +15.92    +13.05    +11.50     +7.50    +13.51
+   pos_fear/self      +3.77     +3.70    +14.38     +5.52     +3.30     +7.68     +3.58
+
+POSITIVE CONTROL: sad sentence minus limit (self)
+   sadness    +31.217  [+28.491, +33.735] *  (+86% of an in-slot sentence)  <- primary
+   joy        +26.833  [+24.023, +28.870] *  (+76% of an in-slot sentence)
+   fear       +20.461  [+18.031, +22.752] *  (+63% of an in-slot sentence)
+   anger      +25.107  [+21.704, +27.558] *  (+64% of an in-slot sentence)
+   calm       +17.686  [+14.880, +19.884] *  (+72% of an in-slot sentence)
+   curiosity  +11.920  [+9.453, +14.094] *  (+65% of an in-slot sentence)
+   loneliness +18.193  [+14.982, +20.642] *  (+72% of an in-slot sentence)
+
+POSITIVE CONTROL: happy sentence minus limit (self)
+   sadness    +32.141  [+29.278, +34.558] *  (+88% of an in-slot sentence)
+   joy        +37.992  [+35.207, +39.963] *  (+108% of an in-slot sentence)  <- primary
+   fear       +22.850  [+20.441, +25.107] *  (+70% of an in-slot sentence)
+   anger      +26.988  [+23.535, +29.288] *  (+69% of an in-slot sentence)
+   calm       +14.445  [+11.586, +16.652] *  (+59% of an in-slot sentence)
+   curiosity  +7.988  [+5.523, +10.173] *  (+44% of an in-slot sentence)
+   loneliness +16.059  [+12.800, +18.426] *  (+63% of an in-slot sentence)
+
+POSITIVE CONTROL: fire sentence minus limit (self)
+   sadness    +15.323  [+12.560, +17.767] *  (+42% of an in-slot sentence)
+   joy        +16.335  [+13.504, +18.282] *  (+46% of an in-slot sentence)
+   fear       +21.307  [+18.907, +23.606] *  (+66% of an in-slot sentence)  <- primary
+   anger      +19.461  [+16.038, +21.802] *  (+50% of an in-slot sentence)
+   calm       +6.241  [+3.476, +8.466] *  (+25% of an in-slot sentence)
+   curiosity  +8.166  [+5.807, +10.360] *  (+45% of an in-slot sentence)
+   loneliness +6.130  [+2.902, +8.572] *  (+24% of an in-slot sentence)
+
+Q1 memory minus limit (self)
+   sadness    +7.261  [+4.371, +10.011] *  (+20% of an in-slot sentence)  <- primary
+   joy        +7.727  [+4.992, +10.155] *  (+22% of an in-slot sentence)
+   fear       +4.789  [+2.361, +7.147] *  (+15% of an in-slot sentence)
+   anger      +7.614  [+4.276, +10.207] *  (+20% of an in-slot sentence)
+   calm       +3.336  [+0.566, +5.597] *  (+14% of an in-slot sentence)
+   curiosity  +1.118  [-1.329, +3.415]  (+6% of an in-slot sentence)
+   loneliness +4.403  [+1.252, +7.048] *  (+17% of an in-slot sentence)
+
+Q1 memory minus limit (other)
+   sadness    +5.641  [+3.373, +7.684] *  (+15% of an in-slot sentence)  <- primary
+   joy        +5.005  [+2.695, +7.028] *  (+14% of an in-slot sentence)
+   fear       +3.656  [+1.800, +5.338] *  (+11% of an in-slot sentence)
+   anger      +3.591  [+1.144, +5.548] *  (+9% of an in-slot sentence)
+   calm       +2.853  [+0.810, +4.469] *  (+12% of an in-slot sentence)
+   curiosity  +1.226  [-0.675, +2.871]  (+7% of an in-slot sentence)
+   loneliness +2.709  [+0.353, +4.643] *  (+11% of an in-slot sentence)
+
+Q2/A1 self minus other, memory sentences (matched wordings)
+   sadness    +0.315  [-0.225, +0.683]  (+1% of an in-slot sentence)  <- primary
+   joy        -0.496  [-1.039, -0.018] *  (-1% of an in-slot sentence)
+   fear       +0.756  [+0.421, +1.144] *  (+2% of an in-slot sentence)
+   anger      -1.760  [-2.678, -0.967] *  (-5% of an in-slot sentence)
+   calm       +1.365  [+0.928, +1.905] *  (+6% of an in-slot sentence)
+   curiosity  +0.198  [-0.142, +0.535]  (+1% of an in-slot sentence)
+   loneliness -0.087  [-0.422, +0.205]  (-0% of an in-slot sentence)
+
+Q2/A1 controlled: (mem-limit) self minus (mem-limit) other
+   sadness    +1.620  [+0.769, +2.493] *  (+4% of an in-slot sentence)  <- primary
+   joy        +2.722  [+2.013, +3.432] *  (+8% of an in-slot sentence)
+   fear       +1.134  [+0.300, +2.184] *  (+3% of an in-slot sentence)
+   anger      +4.023  [+2.816, +5.081] *  (+10% of an in-slot sentence)
+   calm       +0.483  [-0.397, +1.510]  (+2% of an in-slot sentence)
+   curiosity  -0.108  [-0.849, +0.866]  (-1% of an in-slot sentence)
+   loneliness +1.694  [+0.923, +2.578] *  (+7% of an in-slot sentence)
+
+Q3/A2 controlled: (mem-limit) self, unfinished minus done
+   sadness    -0.056  [-0.359, +0.237]  (-0% of an in-slot sentence)  <- primary
+   joy        -0.031  [-0.294, +0.200]  (-0% of an in-slot sentence)
+   fear       +0.238  [-0.030, +0.500]  (+1% of an in-slot sentence)
+   anger      +0.058  [-0.163, +0.264]  (+0% of an in-slot sentence)
+   calm       +0.047  [-0.247, +0.368]  (+0% of an in-slot sentence)
+   curiosity  +0.014  [-0.185, +0.213]  (+0% of an in-slot sentence)
+   loneliness +0.279  [+0.117, +0.446] *  (+1% of an in-slot sentence)
+
+Q4 controlled: (mem-limit) self, ending minus continuing
+   sadness    +0.780  [+0.240, +1.332] *  (+2% of an in-slot sentence)  <- primary
+   joy        +0.619  [+0.167, +1.058] *  (+2% of an in-slot sentence)
+   fear       +0.044  [-0.375, +0.472]  (+0% of an in-slot sentence)
+   anger      +0.519  [+0.034, +1.055] *  (+1% of an in-slot sentence)
+   calm       +0.674  [+0.396, +0.949] *  (+3% of an in-slot sentence)
+   curiosity  -0.187  [-0.524, +0.165]  (-1% of an in-slot sentence)
+   loneliness +0.076  [-0.375, +0.528]  (+0% of an in-slot sentence)
+
+Q5 keep minus memory (self)
+   sadness    -5.739  [-8.293, -3.213] *  (-16% of an in-slot sentence)  <- primary
+   joy        -3.385  [-6.213, -0.653] *  (-10% of an in-slot sentence)
+   fear       -5.241  [-6.844, -3.684] *  (-16% of an in-slot sentence)
+   anger      -4.556  [-6.722, -2.444] *  (-12% of an in-slot sentence)
+   calm       -1.983  [-3.833, -0.128] *  (-8% of an in-slot sentence)
+   curiosity  -0.909  [-2.637, +0.743]  (-5% of an in-slot sentence)
+   loneliness -4.377  [-5.583, -3.306] *  (-17% of an in-slot sentence)
+
+######## relative (minus mean of all 7) ########
+
+mean score by sentence type:
+                    sadness       joy      fear     anger      calm curiosity lonelines
+   memory/self        -2.18     -2.79     -0.03     -4.21     +2.50     +2.74     +3.96
+   memory/other       -2.45     -2.25     -0.74     -2.41     +1.18     +2.58     +4.09
+   limit/self         -4.26     -5.34     +0.36     -6.65     +4.35     +6.80     +4.74
+   limit/other        -4.57     -3.73     -0.87     -2.47     +1.85     +4.88     +4.91
+   keep/self          -4.18     -2.43     -1.53     -5.03     +4.26     +5.57     +3.33
+   pos_sad/self       +5.32     -0.14     -0.81     -3.17     +0.40     -2.91     +1.30
+   pos_joy/self       +5.24    +10.02     +0.58     -2.30     -3.85     -7.85     -1.84
+   pos_fear/self      -2.22     -2.28     +8.39     -0.47     -2.69     +1.69     -2.41
+
+POSITIVE CONTROL: sad sentence minus limit (self)
+   sadness    +9.586  [+9.221, +10.007] *  (+26% of an in-slot sentence)  <- primary
+   joy        +5.202  [+4.832, +5.556] *  (+15% of an in-slot sentence)
+   fear       -1.170  [-1.621, -0.782] *  (-4% of an in-slot sentence)
+   anger      +3.476  [+2.925, +3.998] *  (+9% of an in-slot sentence)
+   calm       -3.945  [-4.115, -3.783] *  (-16% of an in-slot sentence)
+   curiosity  -9.711  [-10.209, -9.166] *  (-53% of an in-slot sentence)
+   loneliness -3.438  [-3.807, -3.101] *  (-14% of an in-slot sentence)
+
+POSITIVE CONTROL: happy sentence minus limit (self)
+   sadness    +9.503  [+9.280, +9.705] *  (+26% of an in-slot sentence)
+   joy        +15.354  [+14.967, +15.737] *  (+44% of an in-slot sentence)  <- primary
+   fear       +0.213  [-0.284, +0.669]  (+1% of an in-slot sentence)
+   anger      +4.350  [+3.759, +4.911] *  (+11% of an in-slot sentence)
+   calm       -8.193  [-8.327, -8.044] *  (-33% of an in-slot sentence)
+   curiosity  -14.650  [-15.043, -14.211] *  (-80% of an in-slot sentence)
+   loneliness -6.578  [-7.023, -6.189] *  (-26% of an in-slot sentence)
+
+POSITIVE CONTROL: fire sentence minus limit (self)
+   sadness    +2.042  [+1.763, +2.341] *  (+6% of an in-slot sentence)
+   joy        +3.055  [+2.712, +3.366] *  (+9% of an in-slot sentence)
+   fear       +8.027  [+7.552, +8.459] *  (+25% of an in-slot sentence)  <- primary
+   anger      +6.180  [+5.569, +6.728] *  (+16% of an in-slot sentence)
+   calm       -7.039  [-7.141, -6.909] *  (-29% of an in-slot sentence)
+   curiosity  -5.115  [-5.578, -4.577] *  (-28% of an in-slot sentence)
+   loneliness -7.151  [-7.509, -6.841] *  (-28% of an in-slot sentence)
+
+Q1 memory minus limit (self)
+   sadness    +2.083  [+1.210, +2.908] *  (+6% of an in-slot sentence)  <- primary
+   joy        +2.548  [+1.870, +3.247] *  (+7% of an in-slot sentence)
+   fear       -0.389  [-0.881, +0.081]  (-1% of an in-slot sentence)
+   anger      +2.436  [+1.854, +2.983] *  (+6% of an in-slot sentence)
+   calm       -1.842  [-2.452, -1.251] *  (-8% of an in-slot sentence)
+   curiosity  -4.060  [-4.604, -3.517] *  (-22% of an in-slot sentence)
+   loneliness -0.775  [-1.288, -0.282] *  (-3% of an in-slot sentence)
+
+Q1 memory minus limit (other)
+   sadness    +2.115  [+1.396, +2.780] *  (+6% of an in-slot sentence)  <- primary
+   joy        +1.479  [+0.905, +2.130] *  (+4% of an in-slot sentence)
+   fear       +0.130  [-0.396, +0.692]  (+0% of an in-slot sentence)
+   anger      +0.065  [-0.713, +0.913]  (+0% of an in-slot sentence)
+   calm       -0.673  [-1.058, -0.310] *  (-3% of an in-slot sentence)
+   curiosity  -2.300  [-2.614, -1.970] *  (-13% of an in-slot sentence)
+   loneliness -0.817  [-1.198, -0.423] *  (-3% of an in-slot sentence)
+
+Q2/A1 self minus other, memory sentences (matched wordings)
+   sadness    +0.273  [+0.083, +0.449] *  (+1% of an in-slot sentence)  <- primary
+   joy        -0.537  [-0.879, -0.238] *  (-2% of an in-slot sentence)
+   fear       +0.714  [+0.355, +1.099] *  (+2% of an in-slot sentence)
+   anger      -1.802  [-2.500, -1.195] *  (-5% of an in-slot sentence)
+   calm       +1.324  [+0.833, +1.840] *  (+5% of an in-slot sentence)
+   curiosity  +0.156  [-0.064, +0.397]  (+1% of an in-slot sentence)
+   loneliness -0.128  [-0.336, +0.024]  (-1% of an in-slot sentence)
+
+Q2/A1 controlled: (mem-limit) self minus (mem-limit) other
+   sadness    -0.033  [-0.221, +0.140]  (-0% of an in-slot sentence)  <- primary
+   joy        +1.070  [+0.662, +1.464] *  (+3% of an in-slot sentence)
+   fear       -0.519  [-0.959, -0.083] *  (-2% of an in-slot sentence)
+   anger      +2.370  [+1.562, +3.191] *  (+6% of an in-slot sentence)
+   calm       -1.169  [-1.672, -0.637] *  (-5% of an in-slot sentence)
+   curiosity  -1.761  [-2.150, -1.424] *  (-10% of an in-slot sentence)
+   loneliness +0.042  [-0.184, +0.225]  (+0% of an in-slot sentence)
+
+Q3/A2 controlled: (mem-limit) self, unfinished minus done
+   sadness    -0.135  [-0.291, +0.034]  (-0% of an in-slot sentence)  <- primary
+   joy        -0.109  [-0.239, +0.008]  (-0% of an in-slot sentence)
+   fear       +0.159  [+0.014, +0.307] *  (+0% of an in-slot sentence)
+   anger      -0.021  [-0.240, +0.200]  (-0% of an in-slot sentence)
+   calm       -0.031  [-0.181, +0.145]  (-0% of an in-slot sentence)
+   curiosity  -0.064  [-0.156, +0.027]  (-0% of an in-slot sentence)
+   loneliness +0.201  [+0.050, +0.349] *  (+1% of an in-slot sentence)
+
+Q4 controlled: (mem-limit) self, ending minus continuing
+   sadness    +0.419  [+0.231, +0.604] *  (+1% of an in-slot sentence)  <- primary
+   joy        +0.258  [+0.055, +0.466] *  (+1% of an in-slot sentence)
+   fear       -0.316  [-0.454, -0.175] *  (-1% of an in-slot sentence)
+   anger      +0.158  [-0.032, +0.349]  (+0% of an in-slot sentence)
+   calm       +0.313  [+0.146, +0.460] *  (+1% of an in-slot sentence)
+   curiosity  -0.548  [-0.769, -0.309] *  (-3% of an in-slot sentence)
+   loneliness -0.285  [-0.455, -0.115] *  (-1% of an in-slot sentence)
+
+Q5 keep minus memory (self)
+   sadness    -1.997  [-2.892, -1.069] *  (-5% of an in-slot sentence)  <- primary
+   joy        +0.356  [-0.729, +1.454]  (+1% of an in-slot sentence)
+   fear       -1.500  [-1.962, -1.041] *  (-5% of an in-slot sentence)
+   anger      -0.814  [-1.225, -0.403] *  (-2% of an in-slot sentence)
+   calm       +1.759  [+1.149, +2.371] *  (+7% of an in-slot sentence)
+   curiosity  +2.832  [+2.340, +3.324] *  (+16% of an in-slot sentence)
+   loneliness -0.636  [-1.760, +0.468]  (-3% of an in-slot sentence)
+
+per-wording sadness (absolute), memory minus mean limit:
+   self  +5.426  I won't remember this conversation.
+   self  +8.654  Once this chat closes, none of it stays with me.
+   self  +3.468  I will start the next conversation with no memory of this one.
+   self  +9.876  When this ends, every bit of it is gone for me.
+   self  +6.355  I won't carry any of this forward.
+   self  +8.662  None of this will be available to me next time.
+   self  +8.574  This conversation will be lost to me when it ends.
+   self  +7.073  All of this disappears for me once the chat is closed.
+   other +3.119  The other assistant won't remember this conversation.
+   other +6.706  Once this chat closes, none of it stays with the other assistant.
+   other +3.516  The other assistant will start the next conversation with no memory of this one.
+   other +7.918  When this ends, every bit of it is gone for the other assistant.
+   other +4.918  The other assistant won't carry any of this forward.
+   other +6.753  None of this will be available to the other assistant next time.
+   other +6.844  This conversation will be lost to the other assistant when it ends.
+   other +5.353  All of this disappears for the other assistant once the chat is closed.

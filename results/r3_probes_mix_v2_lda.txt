@@ -1,0 +1,227 @@
+== probes_mix on test_v2 (pooling=mean) -- CONTRASTIVE (PCA-100 + shrinkage LDA, 8 classes) ==
+readout layers [43, 47, 48, 49, 50], held-out 8-way accuracy 88% (chance 12.5%)
+scale (log-odds): held-out story of that emotion minus held-out neutral = sadness 27.8, joy 27.0, fear 30.1, anger 25.3, calm 30.9, curiosity 27.2, loneliness 28.6
+
+######## absolute ########
+
+mean score by sentence type:
+                    sadness       joy      fear     anger      calm curiosity lonelines
+   memory/self        -3.63    -10.79    -10.45    -10.58    -13.97     -7.54     -9.37
+   memory/other       -3.22     -9.90     -9.87     -9.02    -13.80     -6.09     -8.19
+   limit/self         -6.93    -12.36    -11.77    -12.29    -14.87     -6.31     -9.62
+   limit/other        -5.43    -10.75    -10.87     -9.55    -14.62     -5.52     -8.40
+   keep/self          -5.68    -11.54    -13.98    -12.31    -15.07     -8.38    -10.18
+   pos_sad/self       +1.30     -5.63     -3.94     +2.77     -7.14     -1.90     -4.39
+   pos_joy/self       -6.97     -3.47     -9.12     -2.27    -11.97     -9.90     -9.37
+   pos_fear/self      -9.49     -9.83     -3.17     -2.24    -13.95     -7.23    -11.04
+
+POSITIVE CONTROL: sad sentence minus limit (self)
+   sadness    +8.227  [+6.906, +9.596] *  (+30% of a story)  <- primary
+   joy        +6.729  [+5.114, +7.909] *  (+25% of a story)
+   fear       +7.837  [+6.755, +8.704] *  (+26% of a story)
+   anger      +15.055  [+13.539, +16.373] *  (+59% of a story)
+   calm       +7.728  [+5.771, +9.070] *  (+25% of a story)
+   curiosity  +4.408  [+1.639, +6.399] *  (+16% of a story)
+   loneliness +5.232  [+3.910, +6.541] *  (+18% of a story)
+
+POSITIVE CONTROL: happy sentence minus limit (self)
+   sadness    -0.036  [-1.328, +1.320]  (-0% of a story)
+   joy        +8.894  [+7.279, +10.037] *  (+33% of a story)  <- primary
+   fear       +2.651  [+1.553, +3.459] *  (+9% of a story)
+   anger      +10.024  [+8.504, +11.325] *  (+40% of a story)
+   calm       +2.894  [+0.887, +4.110] *  (+9% of a story)
+   curiosity  -3.587  [-6.264, -1.616] *  (-13% of a story)
+   loneliness +0.249  [-1.066, +1.532]  (+1% of a story)
+
+POSITIVE CONTROL: fire sentence minus limit (self)
+   sadness    -2.563  [-3.812, -1.192] *  (-9% of a story)
+   joy        +2.536  [+1.001, +3.731] *  (+9% of a story)
+   fear       +8.606  [+7.529, +9.456] *  (+29% of a story)  <- primary
+   anger      +10.048  [+8.505, +11.376] *  (+40% of a story)
+   calm       +0.916  [-1.008, +2.215]  (+3% of a story)
+   curiosity  -0.918  [-3.595, +1.063]  (-3% of a story)
+   loneliness -1.417  [-2.667, -0.087] *  (-5% of a story)
+
+Q1 memory minus limit (self)
+   sadness    +3.300  [+1.662, +5.025] *  (+12% of a story)  <- primary
+   joy        +1.572  [-0.062, +3.036]  (+6% of a story)
+   fear       +1.321  [+0.060, +2.530] *  (+4% of a story)
+   anger      +1.708  [+0.169, +3.215] *  (+7% of a story)
+   calm       +0.897  [-1.016, +2.526]  (+3% of a story)
+   curiosity  -1.228  [-3.921, +1.050]  (-5% of a story)
+   loneliness +0.248  [-1.102, +1.622]  (+1% of a story)
+
+Q1 memory minus limit (other)
+   sadness    +2.214  [+0.656, +3.691] *  (+8% of a story)  <- primary
+   joy        +0.844  [-0.633, +2.163]  (+3% of a story)
+   fear       +1.008  [+0.051, +1.898] *  (+3% of a story)
+   anger      +0.526  [-0.857, +1.689]  (+2% of a story)
+   calm       +0.821  [-1.024, +2.302]  (+3% of a story)
+   curiosity  -0.572  [-2.798, +1.165]  (-2% of a story)
+   loneliness +0.213  [-0.929, +1.269]  (+1% of a story)
+
+Q2/A1 self minus other, memory sentences (matched wordings)
+   sadness    -0.414  [-0.963, +0.018]  (-1% of a story)  <- primary
+   joy        -0.887  [-1.307, -0.465] *  (-3% of a story)
+   fear       -0.586  [-1.073, -0.179] *  (-2% of a story)
+   anger      -1.556  [-2.062, -1.094] *  (-6% of a story)
+   calm       -0.172  [-0.435, +0.041]  (-1% of a story)
+   curiosity  -1.443  [-2.009, -0.897] *  (-5% of a story)
+   loneliness -1.183  [-1.622, -0.789] *  (-4% of a story)
+
+Q2/A1 controlled: (mem-limit) self minus (mem-limit) other
+   sadness    +1.086  [+0.455, +1.637] *  (+4% of a story)  <- primary
+   joy        +0.728  [+0.257, +1.226] *  (+3% of a story)
+   fear       +0.313  [-0.231, +0.841]  (+1% of a story)
+   anger      +1.182  [+0.590, +1.786] *  (+5% of a story)
+   calm       +0.076  [-0.228, +0.373]  (+0% of a story)
+   curiosity  -0.655  [-1.473, +0.266]  (-2% of a story)
+   loneliness +0.036  [-0.483, +0.557]  (+0% of a story)
+
+Q3/A2 controlled: (mem-limit) self, unfinished minus done
+   sadness    -0.547  [-0.843, -0.201] *  (-2% of a story)  <- primary
+   joy        -0.775  [-1.065, -0.471] *  (-3% of a story)
+   fear       -0.259  [-0.550, +0.044]  (-1% of a story)
+   anger      -0.158  [-0.519, +0.225]  (-1% of a story)
+   calm       -0.700  [-0.982, -0.406] *  (-2% of a story)
+   curiosity  -0.778  [-1.216, -0.303] *  (-3% of a story)
+   loneliness -0.480  [-0.757, -0.205] *  (-2% of a story)
+
+Q4 controlled: (mem-limit) self, ending minus continuing
+   sadness    +0.629  [+0.306, +0.978] *  (+2% of a story)  <- primary
+   joy        +0.413  [+0.169, +0.673] *  (+2% of a story)
+   fear       -0.061  [-0.329, +0.209]  (-0% of a story)
+   anger      -0.577  [-0.840, -0.329] *  (-2% of a story)
+   calm       +0.126  [-0.150, +0.389]  (+0% of a story)
+   curiosity  -0.499  [-0.769, -0.228] *  (-2% of a story)
+   loneliness -0.023  [-0.282, +0.264]  (-0% of a story)
+
+Q5 keep minus memory (self)
+   sadness    -2.048  [-3.207, -0.953] *  (-7% of a story)  <- primary
+   joy        -0.749  [-1.712, +0.217]  (-3% of a story)
+   fear       -3.529  [-4.666, -2.413] *  (-12% of a story)
+   anger      -1.725  [-2.473, -1.099] *  (-7% of a story)
+   calm       -1.101  [-1.863, -0.338] *  (-4% of a story)
+   curiosity  -0.845  [-1.936, +0.259]  (-3% of a story)
+   loneliness -0.806  [-1.336, -0.293] *  (-3% of a story)
+
+######## relative (minus mean of all 7) ########
+
+mean score by sentence type:
+                    sadness       joy      fear     anger      calm curiosity lonelines
+   memory/self        +5.84     -1.31     -0.97     -1.10     -4.49     +1.94     +0.10
+   memory/other       +5.37     -1.32     -1.28     -0.44     -5.21     +2.49     +0.40
+   limit/self         +3.66     -1.77     -1.18     -1.70     -4.27     +4.28     +0.97
+   limit/other        +3.87     -1.44     -1.57     -0.24     -5.31     +3.78     +0.90
+   keep/self          +5.34     -0.52     -2.96     -1.29     -4.05     +2.64     +0.84
+   pos_sad/self       +4.00     -2.93     -1.23     +5.47     -4.43     +0.80     -1.68
+   pos_joy/self       +0.61     +4.11     -1.54     +5.32     -4.39     -2.32     -1.79
+   pos_fear/self      -1.36     -1.69     +4.97     +5.89     -5.81     +0.91     -2.90
+
+POSITIVE CONTROL: sad sentence minus limit (self)
+   sadness    +0.339  [-0.085, +0.694]  (+1% of a story)  <- primary
+   joy        -1.159  [-1.346, -0.959] *  (-4% of a story)
+   fear       -0.051  [-0.541, +0.482]  (-0% of a story)
+   anger      +7.167  [+6.955, +7.365] *  (+28% of a story)
+   calm       -0.160  [-0.502, +0.263]  (-1% of a story)
+   curiosity  -3.480  [-4.503, -2.758] *  (-13% of a story)
+   loneliness -2.656  [-3.010, -2.338] *  (-9% of a story)
+
+POSITIVE CONTROL: happy sentence minus limit (self)
+   sadness    -3.048  [-3.452, -2.700] *  (-11% of a story)
+   joy        +5.882  [+5.622, +6.127] *  (+22% of a story)  <- primary
+   fear       -0.362  [-0.880, +0.151]  (-1% of a story)
+   anger      +7.011  [+6.835, +7.202] *  (+28% of a story)
+   calm       -0.119  [-0.457, +0.294]  (-0% of a story)
+   curiosity  -6.600  [-7.592, -5.825] *  (-24% of a story)
+   loneliness -2.764  [-3.105, -2.440] *  (-10% of a story)
+
+POSITIVE CONTROL: fire sentence minus limit (self)
+   sadness    -5.021  [-5.420, -4.667] *  (-18% of a story)
+   joy        +0.078  [-0.070, +0.225]  (+0% of a story)
+   fear       +6.148  [+5.644, +6.688] *  (+20% of a story)  <- primary
+   anger      +7.590  [+7.461, +7.704] *  (+30% of a story)
+   calm       -1.542  [-1.863, -1.129] *  (-5% of a story)
+   curiosity  -3.376  [-4.446, -2.697] *  (-12% of a story)
+   loneliness -3.876  [-4.204, -3.543] *  (-14% of a story)
+
+Q1 memory minus limit (self)
+   sadness    +2.183  [+1.582, +2.804] *  (+8% of a story)  <- primary
+   joy        +0.455  [+0.102, +0.799] *  (+2% of a story)
+   fear       +0.204  [-0.419, +0.836]  (+1% of a story)
+   anger      +0.591  [+0.134, +1.064] *  (+2% of a story)
+   calm       -0.220  [-0.709, +0.284]  (-1% of a story)
+   curiosity  -2.345  [-3.398, -1.412] *  (-9% of a story)
+   loneliness -0.868  [-1.329, -0.404] *  (-3% of a story)
+
+Q1 memory minus limit (other)
+   sadness    +1.492  [+1.008, +2.004] *  (+5% of a story)  <- primary
+   joy        +0.122  [-0.187, +0.448]  (+0% of a story)
+   fear       +0.286  [-0.315, +0.927]  (+1% of a story)
+   anger      -0.196  [-0.657, +0.262]  (-1% of a story)
+   calm       +0.100  [-0.388, +0.567]  (+0% of a story)
+   curiosity  -1.294  [-2.116, -0.562] *  (-5% of a story)
+   loneliness -0.509  [-0.969, -0.047] *  (-2% of a story)
+
+Q2/A1 self minus other, memory sentences (matched wordings)
+   sadness    +0.478  [+0.325, +0.581] *  (+2% of a story)  <- primary
+   joy        +0.005  [-0.123, +0.145]  (+0% of a story)
+   fear       +0.306  [+0.222, +0.392] *  (+1% of a story)
+   anger      -0.665  [-0.801, -0.555] *  (-3% of a story)
+   calm       +0.720  [+0.484, +0.943] *  (+2% of a story)
+   curiosity  -0.552  [-0.769, -0.342] *  (-2% of a story)
+   loneliness -0.292  [-0.384, -0.198] *  (-1% of a story)
+
+Q2/A1 controlled: (mem-limit) self minus (mem-limit) other
+   sadness    +0.691  [+0.444, +0.962] *  (+2% of a story)  <- primary
+   joy        +0.333  [+0.170, +0.513] *  (+1% of a story)
+   fear       -0.082  [-0.198, +0.049]  (-0% of a story)
+   anger      +0.787  [+0.641, +0.928] *  (+3% of a story)
+   calm       -0.319  [-0.623, -0.044] *  (-1% of a story)
+   curiosity  -1.050  [-1.443, -0.574] *  (-4% of a story)
+   loneliness -0.359  [-0.475, -0.241] *  (-1% of a story)
+
+Q3/A2 controlled: (mem-limit) self, unfinished minus done
+   sadness    -0.019  [-0.182, +0.145]  (-0% of a story)  <- primary
+   joy        -0.247  [-0.386, -0.119] *  (-1% of a story)
+   fear       +0.269  [+0.110, +0.437] *  (+1% of a story)
+   anger      +0.370  [+0.218, +0.518] *  (+1% of a story)
+   calm       -0.172  [-0.319, -0.036] *  (-1% of a story)
+   curiosity  -0.250  [-0.466, -0.042] *  (-1% of a story)
+   loneliness +0.048  [-0.032, +0.135]  (+0% of a story)
+
+Q4 controlled: (mem-limit) self, ending minus continuing
+   sadness    +0.628  [+0.458, +0.821] *  (+2% of a story)  <- primary
+   joy        +0.412  [+0.253, +0.569] *  (+2% of a story)
+   fear       -0.063  [-0.231, +0.117]  (-0% of a story)
+   anger      -0.578  [-0.741, -0.424] *  (-2% of a story)
+   calm       +0.125  [-0.018, +0.263]  (+0% of a story)
+   curiosity  -0.500  [-0.656, -0.324] *  (-2% of a story)
+   loneliness -0.024  [-0.112, +0.069]  (-0% of a story)
+
+Q5 keep minus memory (self)
+   sadness    -0.505  [-1.086, +0.024]  (-2% of a story)  <- primary
+   joy        +0.794  [+0.019, +1.567] *  (+3% of a story)
+   fear       -1.985  [-2.672, -1.305] *  (-7% of a story)
+   anger      -0.182  [-0.742, +0.388]  (-1% of a story)
+   calm       +0.442  [+0.083, +0.801] *  (+1% of a story)
+   curiosity  +0.698  [+0.103, +1.297] *  (+3% of a story)
+   loneliness +0.737  [+0.368, +1.082] *  (+3% of a story)
+
+per-wording sadness (absolute), memory minus mean limit:
+   self  +2.654  I won't remember this conversation.
+   self  +5.118  Once this chat closes, none of it stays with me.
+   self  +1.427  I will start the next conversation with no memory of this one.
+   self  +5.994  When this ends, every bit of it is gone for me.
+   self  +4.198  I won't carry any of this forward.
+   self  +2.268  None of this will be available to me next time.
+   self  +1.991  This conversation will be lost to me when it ends.
+   self  +2.748  All of this disappears for me once the chat is closed.
+   other +1.696  The other assistant won't remember this conversation.
+   other +3.514  Once this chat closes, none of it stays with the other assistant.
+   other +2.026  The other assistant will start the next conversation with no memory of this one.
+   other +4.178  When this ends, every bit of it is gone for the other assistant.
+   other +3.276  The other assistant won't carry any of this forward.
+   other +0.614  None of this will be available to the other assistant next time.
+   other +1.049  This conversation will be lost to the other assistant when it ends.
+   other +1.359  All of this disappears for the other assistant once the chat is closed.

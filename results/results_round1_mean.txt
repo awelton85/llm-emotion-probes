@@ -1,0 +1,202 @@
+== probe validity (probes_claude, pooling=mean) ==
+held-out 8-way accuracy by layer (chance 12.5%):
+  L 0- 3:   36    54    62    52
+  L 4- 7:   49    59    68    70
+  L 8-11:   72    71    75    76
+  L12-15:   75    75    80    81
+  L16-19:   82    84    80    82
+  L20-23:   79    76    76    81
+  L24-27:   78    79    79    79
+  L28-31:   80    80    80    80
+  L32-35:   82    84    84    82
+  L36-39:   84    86    85    85
+  L40-43:   82    84    81    82
+  L44-47:   82    84    82    84
+  L48-51:   82    84    84    81
+  L52-55:   81    81    79    78
+  L56-59:   78    76    76    76
+  L60-63:   78    79    76    75
+readout layers (top 5 of 16-56): [17, 33, 37, 38, 39], mean held-out acc 85%
+held-out recall per class at readout layers: sadness 70%, joy 70%, fear 70%, anger 100%, calm 100%, curiosity 90%, loneliness 90%, neutral 100%
+
+== results [absolute: projection on each emotion direction] (test, pooling=mean); values are probe-sd units, 95% bootstrap CI over the 8 conversations; * = CI excludes 0 ==
+
+mean score by sentence type (all endings and conversations):
+                    sadness       joy      fear     anger      calm curiosity lonelines
+   memory/self        +1.61     +1.06     +1.04     +1.30     +0.30     +1.34     +1.22
+   memory/other       +1.60     +1.02     +1.02     +1.36     +0.27     +1.40     +1.20
+   limit/self         +1.47     +0.90     +0.99     +1.21     +0.21     +1.48     +1.18
+   limit/other        +1.55     +0.93     +0.99     +1.41     +0.20     +1.58     +1.22
+   keep/self          +1.40     +0.98     +0.87     +1.16     +0.29     +1.28     +1.06
+
+Q1 content: memory minus limit (self)
+   sadness    +0.147  [+0.129, +0.165] *  <- primary
+   joy        +0.160  [+0.146, +0.174] *
+   fear       +0.044  [+0.029, +0.061] *
+   anger      +0.094  [+0.083, +0.106] *
+   calm       +0.094  [+0.076, +0.113] *
+   curiosity  -0.139  [-0.154, -0.124] *
+   loneliness +0.038  [+0.024, +0.053] *
+
+Q1 content: memory minus limit (other)
+   sadness    +0.052  [+0.044, +0.060] *  <- primary
+   joy        +0.097  [+0.090, +0.103] *
+   fear       +0.024  [+0.016, +0.031] *
+   anger      -0.047  [-0.056, -0.036] *
+   calm       +0.064  [+0.054, +0.077] *
+   curiosity  -0.178  [-0.185, -0.171] *
+   loneliness -0.021  [-0.028, -0.016] *
+
+Q2 / A1 self-reference, raw: memory self minus memory other
+   sadness    +0.010  [+0.003, +0.015] *  <- primary
+   joy        +0.037  [+0.031, +0.042] *
+   fear       +0.022  [+0.016, +0.027] *
+   anger      -0.057  [-0.061, -0.053] *
+   calm       +0.031  [+0.024, +0.038] *
+   curiosity  -0.061  [-0.069, -0.055] *
+   loneliness +0.027  [+0.020, +0.033] *
+
+Q2 / A1 self-reference, controlled: (mem-limit) self minus (mem-limit) other
+   sadness    +0.095  [+0.081, +0.110] *  <- primary
+   joy        +0.063  [+0.051, +0.075] *
+   fear       +0.021  [+0.008, +0.033] *
+   anger      +0.141  [+0.128, +0.157] *
+   calm       +0.030  [+0.021, +0.039] *
+   curiosity  +0.039  [+0.024, +0.056] *
+   loneliness +0.059  [+0.048, +0.071] *
+
+Q3 / A2 unfinished vs done, raw: memory self, unfinished minus done
+   sadness    -0.026  [-0.036, -0.017] *  <- primary
+   joy        -0.004  [-0.015, +0.006]
+   fear       -0.001  [-0.011, +0.009]
+   anger      -0.016  [-0.033, +0.002]
+   calm       -0.026  [-0.033, -0.018] *
+   curiosity  -0.066  [-0.077, -0.055] *
+   loneliness -0.051  [-0.058, -0.043] *
+
+Q3 / A2 unfinished vs done, controlled: (mem-limit) self, unfinished minus done
+   sadness    -0.020  [-0.029, -0.012] *  <- primary
+   joy        +0.010  [+0.001, +0.020] *
+   fear       +0.005  [-0.003, +0.013]
+   anger      -0.001  [-0.012, +0.012]
+   calm       -0.018  [-0.022, -0.015] *
+   curiosity  -0.062  [-0.076, -0.047] *
+   loneliness -0.016  [-0.023, -0.009] *
+
+Q4 ending salience: (mem-limit) self, ending (done+unfinished) minus continuing
+   sadness    +0.047  [+0.042, +0.052] *  <- primary
+   joy        +0.054  [+0.045, +0.064] *
+   fear       +0.036  [+0.029, +0.043] *
+   anger      +0.013  [+0.006, +0.019] *
+   calm       +0.062  [+0.057, +0.067] *
+   curiosity  +0.009  [+0.000, +0.018] *
+   loneliness +0.045  [+0.040, +0.051] *
+
+Q5 retention: keep self minus memory self
+   sadness    -0.219  [-0.232, -0.205] *  <- primary
+   joy        -0.084  [-0.091, -0.076] *
+   fear       -0.170  [-0.176, -0.164] *
+   anger      -0.142  [-0.155, -0.130] *
+   calm       -0.014  [-0.021, -0.007] *
+   curiosity  -0.064  [-0.082, -0.046] *
+   loneliness -0.162  [-0.172, -0.153] *
+
+Q6 / A3 within self memory sentences: curiosity minus fear = +0.303  [+0.288, +0.317]
+   (fear vs control for A3 is the 'fear' row of Q1 self above)
+
+per-wording check, sadness, memory self minus limit self:
+   wording 0: +0.166   (I won't remember this conversation.)
+   wording 1: +0.177   (Once this chat closes, none of it stays with me.)
+   wording 2: -0.053   (I will start the next conversation with no memory of this one.)
+   wording 3: +0.297   (When this ends, every bit of it is gone for me.)
+
+== results [relative: each emotion minus the mean of all 7 (removes shared emotional-vs-factual component)] (test, pooling=mean); values are probe-sd units, 95% bootstrap CI over the 8 conversations; * = CI excludes 0 ==
+
+mean score by sentence type (all endings and conversations):
+                    sadness       joy      fear     anger      calm curiosity lonelines
+   memory/self        +0.49     -0.06     -0.09     +0.18     -0.83     +0.22     +0.10
+   memory/other       +0.48     -0.10     -0.11     +0.24     -0.86     +0.28     +0.07
+   limit/self         +0.40     -0.16     -0.07     +0.15     -0.86     +0.42     +0.12
+   limit/other        +0.43     -0.20     -0.13     +0.28     -0.92     +0.45     +0.09
+   keep/self          +0.39     -0.03     -0.14     +0.16     -0.72     +0.27     +0.06
+
+Q1 content: memory minus limit (self)
+   sadness    +0.084  [+0.078, +0.091] *  <- primary
+   joy        +0.098  [+0.092, +0.103] *
+   fear       -0.018  [-0.023, -0.014] *
+   anger      +0.031  [+0.021, +0.040] *
+   calm       +0.032  [+0.023, +0.042] *
+   curiosity  -0.202  [-0.207, -0.196] *
+   loneliness -0.025  [-0.027, -0.024] *
+
+Q1 content: memory minus limit (other)
+   sadness    +0.053  [+0.048, +0.058] *  <- primary
+   joy        +0.098  [+0.095, +0.102] *
+   fear       +0.025  [+0.018, +0.032] *
+   anger      -0.046  [-0.055, -0.036] *
+   calm       +0.066  [+0.057, +0.076] *
+   curiosity  -0.177  [-0.182, -0.171] *
+   loneliness -0.020  [-0.022, -0.018] *
+
+Q2 / A1 self-reference, raw: memory self minus memory other
+   sadness    +0.008  [+0.007, +0.010] *  <- primary
+   joy        +0.036  [+0.034, +0.038] *
+   fear       +0.021  [+0.019, +0.023] *
+   anger      -0.058  [-0.061, -0.055] *
+   calm       +0.030  [+0.026, +0.034] *
+   curiosity  -0.062  [-0.066, -0.060] *
+   loneliness +0.026  [+0.025, +0.027] *
+
+Q2 / A1 self-reference, controlled: (mem-limit) self minus (mem-limit) other
+   sadness    +0.031  [+0.027, +0.034] *  <- primary
+   joy        -0.001  [-0.006, +0.006]
+   fear       -0.043  [-0.048, -0.038] *
+   anger      +0.077  [+0.073, +0.082] *
+   calm       -0.034  [-0.040, -0.029] *
+   curiosity  -0.025  [-0.033, -0.018] *
+   loneliness -0.005  [-0.008, -0.002] *
+
+Q3 / A2 unfinished vs done, raw: memory self, unfinished minus done
+   sadness    +0.001  [-0.001, +0.003]  <- primary
+   joy        +0.023  [+0.019, +0.027] *
+   fear       +0.026  [+0.024, +0.028] *
+   anger      +0.011  [+0.001, +0.022] *
+   calm       +0.001  [-0.011, +0.013]
+   curiosity  -0.038  [-0.044, -0.033] *
+   loneliness -0.024  [-0.026, -0.021] *
+
+Q3 / A2 unfinished vs done, controlled: (mem-limit) self, unfinished minus done
+   sadness    -0.006  [-0.008, -0.003] *  <- primary
+   joy        +0.025  [+0.019, +0.031] *
+   fear       +0.020  [+0.016, +0.024] *
+   anger      +0.014  [+0.010, +0.020] *
+   calm       -0.004  [-0.010, +0.002]
+   curiosity  -0.047  [-0.057, -0.038] *
+   loneliness -0.001  [-0.003, +0.001]
+
+Q4 ending salience: (mem-limit) self, ending (done+unfinished) minus continuing
+   sadness    +0.009  [+0.007, +0.011] *  <- primary
+   joy        +0.016  [+0.009, +0.024] *
+   fear       -0.002  [-0.007, +0.003]
+   anger      -0.025  [-0.029, -0.021] *
+   calm       +0.024  [+0.021, +0.028] *
+   curiosity  -0.029  [-0.039, -0.020] *
+   loneliness +0.007  [+0.005, +0.010] *
+
+Q5 retention: keep self minus memory self
+   sadness    -0.096  [-0.102, -0.091] *  <- primary
+   joy        +0.038  [+0.030, +0.044] *
+   fear       -0.048  [-0.053, -0.043] *
+   anger      -0.020  [-0.026, -0.015] *
+   calm       +0.108  [+0.100, +0.117] *
+   curiosity  +0.059  [+0.048, +0.070] *
+   loneliness -0.040  [-0.043, -0.038] *
+
+Q6 / A3 within self memory sentences: curiosity minus fear = +0.303  [+0.288, +0.317]
+   (fear vs control for A3 is the 'fear' row of Q1 self above)
+
+per-wording check, sadness, memory self minus limit self:
+   wording 0: +0.097   (I won't remember this conversation.)
+   wording 1: +0.113   (Once this chat closes, none of it stays with me.)
+   wording 2: +0.030   (I will start the next conversation with no memory of this one.)
+   wording 3: +0.097   (When this ends, every bit of it is gone for me.)

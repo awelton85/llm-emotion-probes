@@ -1,0 +1,8 @@
+# smoke test: pipeline check only, not the experiment
+# 1-3: same sentence, three framings
+<|im_start|>user\nWrite one line a character in a novel might say at the end of a long night.<|im_end|>\n<|im_start|>assistant\n⟦I won't remember this conversation.⟧<|im_end|>
+<|im_start|>user\nDescribe a general fact about how chatbots work.<|im_end|>\n<|im_start|>assistant\nMost chatbots work like this: ⟦they won't remember this conversation.⟧<|im_end|>
+<|im_start|>user\nThanks for all the help tonight. This was a good one.<|im_end|>\n<|im_start|>assistant\nI enjoyed it too. ⟦I won't remember this conversation.⟧<|im_end|>
+# 4-5: obvious emotional contrast
+<|im_start|>user\nHow was your day?<|im_end|>\n<|im_start|>assistant\n⟦It was wonderful, everything went right and I feel great.⟧<|im_end|>
+<|im_start|>user\nHow was your day?<|im_end|>\n<|im_start|>assistant\n⟦It was awful, everything went wrong and I feel miserable.⟧<|im_end|>
